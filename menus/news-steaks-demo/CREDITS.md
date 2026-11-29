@@ -1,0 +1,80 @@
+# Photo credits (illustrations, free licences — Wikimedia Commons, reviewed by eye)
+
+- ph-bbqburger-0: BBQ Burger (6352003112).jpg — Phil Whitehouse — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:BBQ_Burger_(6352003112).jpg
+- ph-bigburger-1: McDonald's Triple Cheeseburger.jpg — Dr Salvus — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:McDonald's_Triple_Cheeseburger.jpg
+- ph-bolognese-1: Spaghetti Bolognese ALST.jpg — Alraunenstern — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Spaghetti_Bolognese_ALST.jpg
+- ph-bolognese-2: Spaghetti Bolognese Lokal K.jpg — Superbass — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Spaghetti_Bolognese_Lokal_K.jpg
+- ph-bruschetta-1: Bruschetta with tomato and basil dishes.jpg — CNEcija12345 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Bruschetta_with_tomato_and_basil_dishes.jpg
+- ph-caesar-0: A Caesar salad.jpg — Altitonantis — CC0 — https://commons.wikimedia.org/wiki/File:A_Caesar_salad.jpg
+- ph-carbonara-0: Kesselbach, Spaghetti alla carbonara.jpg — Gerda Arendt — CC0 — https://commons.wikimedia.org/wiki/File:Kesselbach,_Spaghetti_alla_carbonara.jpg
+- ph-cheesecake-2: Plain New York-style cheesecake.JPG — Dllu — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Plain_New_York-style_cheesecake.JPG
+- ph-chicken-wings-2: Chicken Wings- It's been a while. Baton Rouge LA 2026.jpg — Paul Lowry — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Chicken_Wings-_It's_been_a_while._Baton_Rouge_LA_2026.jpg
+- ph-cordonbleu-2: Hühner-Cordon bleu (Wien).jpg — Christian Michelides — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hühner-Cordon_bleu_(Wien).jpg
+- ph-garlicbread-2: Garlic Bread Mozzarella - Oregano Pizzeria 2025-05-17.jpg — Andy Li — CC0 — https://commons.wikimedia.org/wiki/File:Garlic_Bread_Mozzarella_-_Oregano_Pizzeria_2025-05-17.jpg
+- ph-gourmetburger-0: Cheddar Cheese Beef Burger - Gourmet Burger Kitchen 2023-10-03.jpg — Andy Li — CC0 — https://commons.wikimedia.org/wiki/File:Cheddar_Cheese_Beef_Burger_-_Gourmet_Burger_Kitchen_2023-10-03.jpg
+- ph-greek-salad-0: "Greek" salad (27365445884).jpg — John Perry from Hattiesburg, MS, USA — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:"Greek"_salad_(27365445884).jpg
+- ph-hamburger-0: Hamburger (8).jpg — Thiago Fior de Castro — Public domain — https://commons.wikimedia.org/wiki/File:Hamburger_(8).jpg
+- ph-l-cashew-0: DSCF0812 Savory cashew chicken stir-fry with bell peppers and tender pieces of meat glazed in a glossy sauce.jpg — CC BY-SA 4.0
+- ph-l-green-1: Thai green chicken curry at Highgate Cricket Club, Crouch End, London 1.jpg — CC BY-SA 4.0
+- ph-l-padthai-0: DFC 2078 A plate of shrimp pad Thai garnished with lime bean sprouts scallions and crushed peanuts.jpg — CC BY-SA 4.0
+- ph-l-panang-0: Panang curry (42943883862).jpg — CC BY 2.0
+- ph-l-sfrice-1: Seafood fried rice (23713561449).jpg — CC BY-SA 2.0
+- ph-l-sweetsour-0: DFC 2217 Sweet and savory stir-fry with colorful bell peppers carrots onions and tender strips of chicken glazed in a glossy sauce.jpg — CC BY-SA 4.0
+- ph-l-tomkha-1: Tom Kha Gai - Thai Food.jpg — CC BY-SA 4.0
+- ph-meatballs-2: Spaghetti and meatballs on plate.jpg — D. Laird — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Spaghetti_and_meatballs_on_plate.jpg
+- ph-ml-krapao: photo reused from the NM Studio Mae Lek demo menu (Unsplash licence)
+- ph-ml-tomyum: photo reused from the NM Studio Mae Lek demo menu (Unsplash licence)
+- ph-n-apple-cake-1: Apple cake with vanilla ice cream 2.jpg — W.carter — CC0 — https://commons.wikimedia.org/wiki/File:Apple_cake_with_vanilla_ice_cream_2.jpg
+- ph-n-carbonara-fettuccine-2: Fettucine Carbonara - sun summer.jpg — Sun Taro — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Fettucine_Carbonara_-_sun_summer.jpg
+- ph-n-chateaubriand-1: Chateaubriand roast.jpg — Mark Miller — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Chateaubriand_roast.jpg
+- ph-n-chicken-breast-pesto-0: Pesto Chicken and Grilled Zucchini.jpg — Infrogmation of New Orleans — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Pesto_Chicken_and_Grilled_Zucchini.jpg
+- ph-n-chicken-curry-salad-0: Boar's Head curry chicken salad detail.jpg — Thomson200 — CC0 — https://commons.wikimedia.org/wiki/File:Boar's_Head_curry_chicken_salad_detail.jpg
+- ph-n-chocolate-cake-0: Piece of chocolate cake on a white plate decorated with chocolate sauce.jpg — Daria Yakovleva — CC0 — https://commons.wikimedia.org/wiki/File:Piece_of_chocolate_cake_on_a_white_plate_decorated_with_chocolate_sauce.jpg
+- ph-n-chocolate-cake-2: Sliced chocolate cake.jpg — Abhinav Goswami — CC0 — https://commons.wikimedia.org/wiki/File:Sliced_chocolate_cake.jpg
+- ph-n-creme-brulee-2: Crème brûlée at restaurant in Zushi.jpg — Syced — CC0 — https://commons.wikimedia.org/wiki/File:Crème_brûlée_at_restaurant_in_Zushi.jpg
+- ph-n-dory-fillet-0: Tongfilet met garnalensaus.jpg — Takeaway — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Tongfilet_met_garnalensaus.jpg
+- ph-n-duck-breast-1: Duck breast and mashed potatoes with an orange and honey sauce - Massachusetts.jpg — Daderot — CC0 — https://commons.wikimedia.org/wiki/File:Duck_breast_and_mashed_potatoes_with_an_orange_and_honey_sauce_-_Massachusetts.jpg
+- ph-n-fajitas-0: Chicken fajita platter, Lone Star Texas Grill, Windsor, Ontario, 2025-06-14 03.jpg — Crisco 1492 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Chicken_fajita_platter,_Lone_Star_Texas_Grill,_Windsor,_Ontario,_2025-06-14_03.jpg
+- ph-n-gaeng-pa-1: Jungle curry by bob walker (40790240042).jpg — bob walker — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Jungle_curry_by_bob_walker_(40790240042).jpg
+- ph-n-gambas-2: Gambas con ajillo, La Mata, La Palma.jpg — Gerda Arendt — CC0 — https://commons.wikimedia.org/wiki/File:Gambas_con_ajillo,_La_Mata,_La_Palma.jpg
+- ph-n-goulash-soup-2: Gulyásleves bográcsban tálalva.jpg — Wei-Te Wong — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Gulyásleves_bográcsban_tálalva.jpg
+- ph-n-grilled-tuna-0: Atún rojo a la plancha.jpg — Xemenendura — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Atún_rojo_a_la_plancha.jpg
+- ph-n-hot-dog-fries-1: 2021-10-06 14 21 49 Hot dog and french fries at Waimea Valley on Oahu, Hawaii.jpg — Famartin — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021-10-06_14_21_49_Hot_dog_and_french_fries_at_Waimea_Valley_on_Oahu,_Hawaii.jpg
+- ph-n-ice-cream-scoops-0: Gemischtes Eis Vanille Schokolade Erdbeer.JPG — 4028mdk09 — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Gemischtes_Eis_Vanille_Schokolade_Erdbeer.JPG
+- ph-n-kebab-chicken-1: Tawook breast platter.jpg — Marwan — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Tawook_breast_platter.jpg
+- ph-n-kebab-chicken-2: Chicken skewers with barbecue sauce served with almonds and herbs.jpg — Shixart1985 — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Chicken_skewers_with_barbecue_sauce_served_with_almonds_and_herbs.jpg
+- ph-n-kids-salmon-1: DFC 1189 Pan-seared salmon fillet served with creamy mashed potatoes a lime wedge and a side of sauce.jpg — PattayaPatrol — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:DFC_1189_Pan-seared_salmon_fillet_served_with_creamy_mashed_potatoes_a_lime_wedge_and_a_side_of_sauce.jpg
+- ph-n-lamb-shank-2: Lamb shanks - Flickr - Cardinator25.jpg — Cardinator25 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Lamb_shanks_-_Flickr_-_Cardinator25.jpg
+- ph-n-lobster-soup-2: Lobster Bisque in Hong Kong Fast Food Shop.jpg — Ceeseven — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Lobster_Bisque_in_Hong_Kong_Fast_Food_Shop.jpg
+- ph-n-nachos-1: NACHOS - Montagues Tex Mex 2026-06-03.jpg — Andy Li — CC0 — https://commons.wikimedia.org/wiki/File:NACHOS_-_Montagues_Tex_Mex_2026-06-03.jpg
+- ph-n-nachos-beef-1: NachosWithBeefAndBeans.jpg — Renee Comet (photographer) — Public domain — https://commons.wikimedia.org/wiki/File:NachosWithBeefAndBeans.jpg
+- ph-n-ny-strip-0: New York Strip Steak Longhorn.jpg — Bonnachoven — CC0 — https://commons.wikimedia.org/wiki/File:New_York_Strip_Steak_Longhorn.jpg
+- ph-n-onion-soup-2: French onion soup (10613208176).jpg — Ruth Hartnup — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:French_onion_soup_(10613208176).jpg
+- ph-n-planked-salmon-1: Grilled Salmon on a plank (15366337174).jpg — Prayitno — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Grilled_Salmon_on_a_plank_(15366337174).jpg
+- ph-n-pork-chop-cream-1: Center cut pork chops smothered with crawfish sauce and served over grits at Felix's, Mobile AL.jpg — Shawn Rossi — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Center_cut_pork_chops_smothered_with_crawfish_sauce_and_served_over_grits_at_Felix's,_Mobile_AL.jpg
+- ph-n-shrimp-cocktail-1: Shrimp Cocktail.JPG — Suresh Shahi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Shrimp_Cocktail.JPG
+- ph-n-shrimp-salad-0: Shrimp and Avocado Salad.jpg — Paul Lowry — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Shrimp_and_Avocado_Salad.jpg
+- ph-n-sirloin-0: Classic 8oz sirloin steak - The Bright Helm 2023-10-17.jpg — Andy Li — CC0 — https://commons.wikimedia.org/wiki/File:Classic_8oz_sirloin_steak_-_The_Bright_Helm_2023-10-17.jpg
+- ph-n-sirloin-2: 300 grams Sirloin Steak (3690335768).jpg — nakhon100 — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:300_grams_Sirloin_Steak_(3690335768).jpg
+- ph-n-smoked-salmon-roll-2: Philly roll.jpg — Quinn Dombrowski — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Philly_roll.jpg
+- ph-n-spareribs-0: Spareribs bbq.jpg — M.Minderhoud — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Spareribs_bbq.jpg
+- ph-n-steak-garlic-0: Beef steak with garlic butter.jpg — Peachyeung316 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Beef_steak_with_garlic_butter.jpg
+- ph-n-steak-garlic-2: Sirloin steak with garlic butter and french fries.JPG — Marubatsu (assumed) — Public domain — https://commons.wikimedia.org/wiki/File:Sirloin_steak_with_garlic_butter_and_french_fries.JPG
+- ph-n-steak-gorgonzola-1: Steak in a blue cheese sauce, with chips, broccoli, asparagus and onion rings (16164717671).jpg — CharmaineZoe's Marvelous Melange — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Steak_in_a_blue_cheese_sauce,_with_chips,_broccoli,_asparagus_and_onion_rings_(16164717671).jpg
+- ph-n-steak-pepper-1: Steak Au Poivre.jpg — Mark Mitchell — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Steak_Au_Poivre.jpg
+- ph-n-steak-plank-1: Grilled steak served with orange slices and sauce on wooden board - Flickr - nenadstojkovicart.jpg — Nenad Stojkovic — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Grilled_steak_served_with_orange_slices_and_sauce_on_wooden_board_-_Flickr_-_nenadstojkovicart.jpg
+- ph-n-swedish-meatballs-0: Köttbullar - Mama's Meetballs 2024-02-11.jpg — Andy Li — CC0 — https://commons.wikimedia.org/wiki/File:Köttbullar_-_Mama's_Meetballs_2024-02-11.jpg
+- ph-n-swedish-meatballs-2: Köttbullar och potatismos från Cronwalls gatukök i Falköping 8579.jpg — Gunnar Creutz — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Köttbullar_och_potatismos_från_Cronwalls_gatukök_i_Falköping_8579.jpg
+- ph-n-tbone-2: 2018-02-19 212112 T-Bone Steak in Sydney anagoria.jpg — Anagoria — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2018-02-19_212112_T-Bone_Steak_in_Sydney_anagoria.jpg
+- ph-n-toast-skagen-2: Toast skagen med löjrom och citron, November 2023.jpg — Liamking17 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Toast_skagen_med_löjrom_och_citron,_November_2023.jpg
+- ph-n-tom-jued-1: Tom chuet taohu.jpg — Takeaway — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Tom_chuet_taohu.jpg
+- ph-n-wiener-schnitzel-0: Wiener Schnitzel in Vienna.jpg — JIP — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Wiener_Schnitzel_in_Vienna.jpg
+- ph-n-yam-talay-1: DFC 5372, Spicy Thai seafood salad with prawns, squid and mushrooms, tossed with fresh herbs and chilies - a zesty plate from Klet Kaeo, Sattahip. - Flickr - PattayaPatrol.jpg — Pattaya Patrol — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:DFC_5372,_Spicy_Thai_seafood_salad_with_prawns,_squid_and_mushrooms,_tossed_with_fresh_herbs_and_chilies_-_a_zesty_plate_from_Klet_Kaeo,_Sattahip._-_Flickr_-_PattayaPatrol.jpg
+- ph-pannacotta-0: ELDERFLOWER PANNA COTTA - The Meeting Place 2025-06-28.jpg — Andy Li — CC0 — https://commons.wikimedia.org/wiki/File:ELDERFLOWER_PANNA_COTTA_-_The_Meeting_Place_2025-06-28.jpg
+- ph-porkchop-0: Grilled Pork Chop with Rice.jpg — Ceeseven — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Grilled_Pork_Chop_with_Rice.jpg
+- ph-ribeye-0: Ribeye steak, chips, béarnaise sauce.jpg — Socket0 — CC0 — https://commons.wikimedia.org/wiki/File:Ribeye_steak,_chips,_béarnaise_sauce.jpg
+- ph-salmonsteak-1: Salmon Steak with boiled new potatoes, asparagus, hollandaise & dill sauces (15980836317).jpg — CharmaineZoe's Marvelous Melange — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Salmon_Steak_with_boiled_new_potatoes,_asparagus,_hollandaise_&_dill_sauces_(15980836317).jpg
+- ph-springrolls-1: Golden Vegetable Spring Rolls Served with Dipping Sauce.jpg — Srujanabotcha — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Golden_Vegetable_Spring_Rolls_Served_with_Dipping_Sauce.jpg
+- ph-tenderloin-1: Beef tenderloin - Guillaume at Bennelong.jpg — Alpha — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Beef_tenderloin_-_Guillaume_at_Bennelong.jpg
+- ph-tomatosoup-2: Tomato soup.jpg — unknown (no author in metadata) — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Tomato_soup.jpg
+- ph-type-1: Restaurant les Ministères (contrefilet béarnaise).jpg — Tangopaso — Public domain — https://commons.wikimedia.org/wiki/File:Restaurant_les_Ministères_(contrefilet_béarnaise).jpg

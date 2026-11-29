@@ -31,6 +31,12 @@ CITIES = [
     ("TH", "Thaïlande", "Pattaya", 12.9300, 100.8800, "th"),
     ("TH", "Thaïlande", "Bangkok Silom", 13.7250, 100.5300, "th"),
     ("TH", "Thaïlande", "Krabi Ao Nang", 8.0310, 98.8230, "th"),
+    # Zones locales autour de Jomtien / Pattaya (Mourad y est sur place : visite possible)
+    ("TH", "Thaïlande", "Jomtien Beach", 12.8800, 100.8780, "th"),
+    ("TH", "Thaïlande", "Na Jomtien", 12.8600, 100.9000, "th"),
+    ("TH", "Thaïlande", "Pratumnak", 12.9100, 100.8620, "th"),
+    ("TH", "Thaïlande", "Pattaya Sud", 12.9150, 100.8750, "th"),
+    ("TH", "Thaïlande", "Naklua", 12.9580, 100.8960, "th"),
     # Japon
     ("JP", "Japon", "Kyoto", 35.0050, 135.7700, "ja"),
     ("JP", "Japon", "Osaka Namba", 34.6650, 135.5000, "ja"),
