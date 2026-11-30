@@ -1,0 +1,25 @@
+# Registre des restaurants — déjà proposés / contactés (à lire AVANT de proposer un nouveau prospect)
+
+Source de vérité = ce que Mourad dit. Claude ne voit pas WhatsApp/LINE : il ne sait jamais si un message est parti ni s'il a eu une réponse.
+Mourad met à jour la colonne « Statut » (ou le dit à Claude), et Claude la recopie ici + dans le tableau de bord.
+
+| Restaurant | Ville | Démo | Statut | Canal vérifié ? |
+|---|---|---|---|---|
+| AZUR Restaurant & Lounge | Jomtien | menus/azur-restaurant-demo | message envoyé (Mourad, 2026-11-28) | WhatsApp donné par Mourad |
+| Primo Bistro & Wine Bar | Jomtien | menus/primo-bistro-demo | déjà contacté (dit par Mourad 2026-11-30) | bouton WhatsApp publié sur leur site |
+| Chez Mony | Pattaya | menus/chez-mony-demo | déjà contacté (dit par Mourad 2026-11-30) | numéro WhatsApp publié sur leur site |
+| Café des Amis | Pratumnak | menus/cafe-des-amis-demo | déjà contacté (dit par Mourad 2026-11-30) | bouton WhatsApp + LINE @cafedesamis publiés sur leur site |
+| Back-Fabrik | Jomtien Sai Song | menus/back-fabrik-demo | déjà contacté (dit par Mourad 2026-11-30) | NON vérifié (téléphone mobile seulement) |
+| News Steaks & Grill | Pratumnak | menus/news-steaks-demo | à confirmer | aucun WhatsApp public (téléphone fixe + email) |
+| Po Thai | Playa del Carmen (MX) | menus/po-thai-demo | à confirmer | boutons WhatsApp publiés sur leur site (2 numéros, celui de Playa à confirmer) |
+| Milk & Madu | Bali | menus/milk-madu-demo | à confirmer | lien wa.me publié sur leur site |
+| ครัววัชรี Watcharee Thai Seafood | Jomtien | menus/watcharee-thai-seafood | relancé / à confirmer | — |
+| Pelmeni Club | Pattaya | menus/pelmeni-club-demo | à confirmer | — |
+
+Aucune réponse reçue à ce jour (dit par Mourad 2026-11-30).
+
+## Règles pour Claude
+1. Avant de proposer ou préparer un restaurant : lire ce fichier, `clients/`, la base du tableau de bord (statuts) et `prospection/out/known.txt`. Jamais un restaurant déjà listé.
+2. « WhatsApp vérifié » = lien wa.me / bouton WhatsApp présent sur le site officiel du restaurant (ou donné par le restaurant). Un numéro de mobile seul = « non vérifié » : le dire clairement.
+3. Claude ne peut pas tester si un numéro a WhatsApp et ne peut rien envoyer : toujours écrire « je n'ai rien envoyé » et « tu envoies ».
+4. Demander à Mourad quels restaurants il a déjà contactés quand ce fichier est en doute.

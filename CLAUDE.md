@@ -426,3 +426,11 @@ ne correspond, chercher davantage (autres noms, autres requêtes) plutôt que de
 
 ## Radar Menus QR — prospection mondiale (2026-11-27, priorité n°1 de Mourad)
 `prospection/` : moteur Python sans dépendance (OpenStreetMap/Overpass via miroir maps.mail.ru + pages publiques des restaurants), score /100 explicable, messages en 14 langues, tableau de bord = artifact privé (base `db` : collections `prospects`, `runs`, `index/known`). Objectif : ≥ 1 prospect **qualifié** par jour, jamais fabriqué ; rien n'est envoyé sans Mourad ; email à froid interdit en Allemagne/Autriche ; « stop » = jamais recontacter. Les prospects ne vont **pas** dans le dépôt (public). Tâche quotidienne cloud (18h47 Thaïlande), texte dans `prospection/DAILY.md`. Détails : `prospection/README.md`.
+
+## Avant de proposer un prospect : toujours vérifier (demandé par Mourad, 2026-11-30)
+Mourad a reçu plusieurs fois des restaurants qu'il avait déjà contactés, et personne ne répond. Avant tout nouveau prospect :
+lire `prospection/CONTACTES.md` (registre « déjà contacté »), `clients/`, les statuts du tableau de bord et `known.txt`, et vérifier
+que le canal existe vraiment (bouton/lien WhatsApp ou LINE publié par le restaurant ; un mobile seul = non vérifié, à dire).
+Claude n'envoie rien et ne voit pas les réponses : demander à Mourad ce qu'il a déjà contacté en cas de doute, puis mettre à jour le registre.
+Pour la Thaïlande, la vente en personne (Jomtien/Pattaya, il habite à côté) marche mieux qu'un message à froid : toujours la proposer en premier.
+Nouveaux menus : la langue du pays du restaurant en PREMIER (réglage `forceDefaultLang:true`, `defaultLang` = langue locale, langue locale en tête de `langs`) ; déjà dans le moteur `menus/assets/menu.js`.
