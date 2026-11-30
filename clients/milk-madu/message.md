@@ -1,21 +1,19 @@
-# Message prêt à envoyer — Milk & Madu (Bali : Berawa/Canggu, Uluwatu, Seminyak, Ubud)
+# Message prêt à envoyer — Milk & Madu (version 2 : gratuit puis prix très bas, QR à imprimer/plastifier)
 
-Rien n'a été envoyé. À relire et envoyer par Mourad lui-même (un seul message ; une relance max après 48 h).
-WhatsApp public du site : +62 877 6971 4072 · email pr@madufamily.com (contact presse/PR du groupe Madu Family) · Instagram @milkandmadu
+Rien n'a été envoyé. Mourad envoie lui-même.
 Démo : https://mouradoulf-cmd.github.io/Mourad-site/menus/milk-madu-demo/
-Honnêteté : toute la carte vient de leurs PDF publics (216 lignes de menu → 260 entrées avec variantes), prix en milliers de roupies (« 55 K IDR » = Rp 55 000), hors taxe 10 % et service 7 %. Toutes les photos sont des illustrations libres (Wikimedia/Unsplash), pas les leurs. 5 lignes sans photo (Cocktail Prawn Roll, Madu Salad, Charred Broccoli, Hard Seltzer, Chamomile Tea). Pour les cocktails à nom inventé et les vins, la photo est un exemple du même type (le menu l'indique). Traductions faites par Claude : à faire relire par des natifs avant une vraie mise en service.
-C'est un groupe (plusieurs adresses) : le contact WhatsApp peut être celui d'une adresse précise ; si la personne n'est pas décisionnaire, demander « who handles your menus / marketing ? ».
 
 ## English
 Hello! My name is Mourad, from NM Studio 🙏
-I made a free sample QR menu for Milk & Madu using the menus on your website (breakfast, lunch, dinner, pizzas, drinks), so your guests from all over the world can read it in 20 languages, see a photo of every dish and show their order to the team.
+I prepared a free sample QR menu for Milk & Madu using the menus on your website (breakfast, lunch, dinner, pizzas, drinks): your guests scan the code, read the menu in 20 languages, see a photo of every dish and show their order to the team.
 Try it here 👉 https://mouradoulf-cmd.github.io/Mourad-site/menus/milk-madu-demo/
-It is an unofficial sample made for free; the photos are illustrations, not yours, and the dishes and prices come from your public PDFs, so please tell me anything to correct.
-If you like it, I can set it up properly with your own photos, your branding and QR stands for your tables. Who should I talk to about this? Thank you!
+I made it for free. If you are interested, I can offer it to you at a very low price, much cheaper than agencies: I send you the QR code, you take it to a print shop, laminate it and put it on your tables. That's all, simple and ready to use. I can also add your own photos and branding, and correct anything you want.
+Who should I talk to about this? Just reply here and I will tell you everything. Thank you!
 
 ## Bahasa Indonesia
 Halo! Saya Mourad dari NM Studio 🙏
-Saya membuat contoh menu QR gratis untuk Milk & Madu dari menu di website Anda (sarapan, makan siang, makan malam, pizza, minuman), agar tamu dari seluruh dunia bisa membacanya dalam 20 bahasa, melihat foto setiap hidangan, dan menunjukkan pesanan ke tim.
+Saya menyiapkan contoh menu QR gratis untuk Milk & Madu dari menu di website Anda (sarapan, makan siang, makan malam, pizza, minuman): tamu memindai kode, membaca menu dalam 20 bahasa, melihat foto setiap hidangan, dan menunjukkan pesanan ke tim.
 Silakan coba di sini 👉 https://mouradoulf-cmd.github.io/Mourad-site/menus/milk-madu-demo/
-Ini contoh tidak resmi dan gratis; foto hanya ilustrasi (bukan foto Anda), dan hidangan serta harga berasal dari PDF publik Anda. Kabari saya jika ada yang perlu dikoreksi.
-Jika suka, saya bisa menyiapkannya dengan foto asli, branding, dan stand QR untuk meja Anda. Dengan siapa sebaiknya saya berbicara? Terima kasih!
+Ini saya buat gratis. Jika Anda tertarik, saya bisa menawarkannya dengan harga sangat murah, jauh lebih murah dari agensi: saya kirim kode QR-nya, Anda cetak di percetakan, laminating, lalu taruh di meja. Itu saja, sederhana dan siap pakai. Saya juga bisa menambahkan foto asli dan branding Anda, serta mengoreksi apa pun yang Anda mau.
+Dengan siapa sebaiknya saya berbicara? Balas saja di sini dan saya jelaskan semuanya. Terima kasih!
+
