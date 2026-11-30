@@ -13,24 +13,25 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 os.environ["DB_PATH"] = os.path.join(tempfile.mkdtemp(), "demo.db")
 os.environ.setdefault("LLM_PROVIDER", "none")
 
-from app import config, db  # noqa: E402
+from app import db  # noqa: E402
 from app.channels.console import ConsoleChannel  # noqa: E402
 from app.seed import seed_demo  # noqa: E402
 from app.services import conversation, reports  # noqa: E402
 
 TZ = ZoneInfo("Asia/Bangkok")
-SCRIPT = [  # (jour/heure fictifs du message, texte du client)
-    ((2026, 12, 7, 9, 30), "สวัสดีค่ะ"),                      # lundi 9h30 : fermé
-    ((2026, 12, 7, 9, 31), "ร้านเปิดกี่โมงคะ"),
-    ((2026, 12, 7, 9, 32), "Do you have Pad Thai? how much?"),
-    ((2026, 12, 7, 9, 33), "ต้มยำกุ้งราคาเท่าไหร่"),
-    ((2026, 12, 7, 9, 34), "มีที่จอดรถไหม"),
-    ((2026, 12, 7, 9, 35), "อยากจองโต๊ะ"),
-    ((2026, 12, 7, 9, 36), "พรุ่งนี้ 2 ทุ่ม 4 คน"),
-    ((2026, 12, 7, 9, 37), "คุณสมศรี 0812345678"),
-    ((2026, 12, 7, 9, 38), "ใช่"),
-    ((2026, 12, 7, 9, 39), "ขอบคุณค่ะ"),
-    ((2026, 12, 7, 9, 40), "can I speak to a person?"),
+SCRIPT = [  # (jour/heure fictifs du message, texte du client) — lundi 7 déc. 2026, 21h : le restaurant est FERMÉ le lundi
+    ((2026, 12, 7, 21, 30), "สวัสดีค่ะ"),
+    ((2026, 12, 7, 21, 31), "พรุ่งนี้ร้านเปิดกี่โมงคะ"),
+    ((2026, 12, 7, 21, 32), "ผัดไทยกี่บาท"),                     # nom partiel, comme dans la vraie vie
+    ((2026, 12, 7, 21, 33), "Do you have vegetarian food?"),     # FAQ en anglais
+    ((2026, 12, 7, 21, 34), "มีเมนูแนะนำไหม"),
+    ((2026, 12, 7, 21, 35), "อยากจองโต๊ะ"),
+    ((2026, 12, 7, 21, 36), "พรุ่งนี้ 2 ทุ่ม 4 คน"),
+    ((2026, 12, 7, 21, 37), "ยืนยัน"),
+    ((2026, 12, 7, 21, 38), "👍"),
+    ((2026, 12, 7, 21, 39), "ขอยกเลิกการจอง"),
+    ((2026, 12, 7, 21, 40), "ยืนยัน"),
+    ((2026, 12, 7, 21, 41), "I want to speak to a person about a birthday party"),
 ]
 
 

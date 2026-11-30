@@ -20,6 +20,7 @@ class MenuItem:
     description_th: str = ""
     description_en: str = ""
     available: bool = True
+    featured: bool = False              # plat « recommandé » (⭐)
 
 
 @dataclass
@@ -48,6 +49,11 @@ class Business:
     faqs: list[Faq] = field(default_factory=list)
     reservations_enabled: bool = True
     llm_enabled: bool = True
+    closures: set[str] = field(default_factory=set)   # dates de fermeture exceptionnelle 'YYYY-MM-DD'
+    notice: str = ""                                  # annonce libre (ex. « fermé pour travaux du 1 au 5 »)
+    capacity: int = 0                                 # couverts max par créneau de 90 min (0 = illimité)
+    auto_confirm: bool = True                         # réservation confirmée sans validation du patron
+    owner_linked: bool = False                        # un propriétaire reçoit les alertes (vrai « j'ai prévenu »)
 
 
 @dataclass
@@ -60,6 +66,8 @@ class Context:
     is_new_customer: bool = False
     promo_consent: int = 0              # 0 inconnu, 1 oui, -1 non
     message_count: int = 0
+    reservations: list[dict[str, Any]] = field(default_factory=list)   # réservations à venir de CE client
+    bookings: list[dict[str, Any]] = field(default_factory=list)       # toutes les réservations à venir (capacité)
 
 
 @dataclass

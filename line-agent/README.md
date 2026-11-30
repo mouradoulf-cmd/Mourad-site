@@ -1,68 +1,72 @@
 # LINE Agent — réceptionniste IA pour comptes officiels LINE (Thaïlande)
 
-Répond 24h/24 en **thaï et anglais** sur LINE : horaires, adresse, menu, prix, FAQ, **réservations**, collecte des
-clients (mini-CRM + consentement promo), alertes au patron, **rapport quotidien**. **Zéro coût obligatoire** : le moteur
-fonctionne par règles (aucune API payante) ; un modèle gratuit (Ollama local, Groq, Together, Hugging Face) peut en option
-répondre aux questions inhabituelles.
+Répond 24h/24 en **thaï et en anglais** sur LINE : horaires (par jour, jours fériés), adresse, menu, prix (même sur un nom partiel :
+« ผัดไทย »), recommandations, FAQ du restaurant, **réservations complètes** (capacité, confirmation automatique, annulation par le
+client, rappel la veille), collecte des clients LINE (mini-CRM, promo uniquement avec consentement), alertes au patron et **rapport du soir**.
+**Zéro coût obligatoire** : le moteur fonctionne par règles (aucune API payante). Un modèle gratuit (Ollama local, Groq, Together,
+Hugging Face — avec 2e modèle de repli et disjoncteur) peut en option répondre aux questions inhabituelles ; ses réponses sont filtrées
+(aucun prix, lien ou téléphone inventé).
 
-Python 3.10+ · FastAPI · SQLite · admin HTML/JS (sans build) · voir `ARCHITECTURE.md` pour le rôle de chaque fichier.
+Python 3.10+ · FastAPI · SQLite · admin HTML/JS en **thaï** (sans build) · `ARCHITECTURE.md` = rôle de chaque fichier · `AUDIT.md` = audit et corrections.
 
 ## 1. Installer
 ```bash
 cd line-agent
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env        # puis éditez (facultatif pour tester)
+cp .env.example .env        # facultatif pour tester
 ```
 
 ## 2. Voir la démo (aucun compte LINE requis)
 ```bash
 python scripts/demo_conversation.py
 ```
-Simule une cliente fictive (thaï + anglais) : question d'horaires quand c'est fermé, prix, FAQ, réservation complète,
-demande d'un humain, puis le rapport du jour. Tests : `pip install -r requirements-dev.txt && pytest -q` (29 tests).
+Une cliente fictive écrit en thaï/anglais un lundi soir (restaurant fermé) : horaires de demain, prix d'un plat par nom partiel, FAQ,
+recommandations, réservation, 👍, annulation, demande d'un humain, puis le rapport du soir. Tests : `pip install -r requirements-dev.txt && pytest -q` (≈ 80 tests).
 
 ## 3. Lancer le serveur
 ```bash
 python run.py                # http://localhost:8000  (port $PORT si défini)
 ```
-Au premier lancement, créez un commerce (une clé admin s'affiche **une seule fois**) :
+Créer un commerce (la clé admin n'apparaît qu'**une fois**) :
 ```bash
 python scripts/add_client.py --slug mon-resto --name "Mon Resto" --particle ครับ --secret <LINE secret> --token <LINE token>
 ```
-Ou le restaurant de démonstration : `python -c "from app import db; db.init_db(); from app.seed import seed_demo; print(seed_demo())"`.
-Ouvrez `http://localhost:8000/admin/?c=mon-resto`, collez la clé : tableau de bord, horaires, menu, réponses (FAQ),
-réservations, clients (export CSV), **simulateur** (« Try the bot ») et connexion LINE.
+Restaurant de démonstration (secret LINE aléatoire) : `python -c "from app import db; db.init_db(); from app.seed import seed_demo; print(seed_demo())"`.
+Ouvrez `http://localhost:8000/admin/?c=mon-resto` : **guide de démarrage** (6 étapes), tableau de bord, boutique + horaires + jours de fermeture,
+menu (interrupteurs « épuisé » / « ⭐ recommandé »), réponses (FAQ, exemples à un clic, « ajouter comme réponse » depuis les questions
+non comprises), réservations, clients (CSV, effacement PDPA), **« ลองคุยกับบอท »** (simulateur) et connexion LINE pas à pas. Interface thaï (bouton EN).
 
 ## 4. Brancher un vrai compte LINE
-Pas à pas dans `deploy/DEPLOY.md` (secret + access token → URL `https://…/webhook/<slug>` → *Verify*). LINE exige du HTTPS public ;
-en local, utilisez un tunnel (ex. `cloudflared tunnel --url http://localhost:8000` ou ngrok).
+Pas à pas dans `deploy/DEPLOY.md` (secret + access token → webhook `https://…/webhook/<slug>` → *Verify*). LINE exige du HTTPS public ;
+en local : `cloudflared tunnel --url http://localhost:8000` ou ngrok. Le patron relie son LINE avec un **code à 6 chiffres** (admin → Connecter LINE).
 
-## 5. Ajouter un nouveau client (commerce)
-1. `python scripts/add_client.py --slug <id> --name "<Nom>" --secret … --token …` (ou `POST /api/super/clients` avec `X-Super-Key`).
-2. Donnez-lui son lien admin + sa clé ; il remplit horaires, menu et réponses (≈ 15 min), teste dans le simulateur.
-3. Il met le webhook `https://votre-domaine/webhook/<id>` dans LINE Developers et lui envoie `/owner <clé>` pour recevoir alertes et rapports.
-Chaque commerce a son propre webhook, ses clés LINE et ses données (isolation par `client_id`).
+## 5. Ajouter un nouveau client
+1. `python scripts/add_client.py --slug <id> --name "<Nom>" --secret … --token …` (ou `POST /api/super/clients`, en-tête `X-Super-Key`).
+2. Envoyez-lui lien admin + clé ; il suit le guide de démarrage (≈ 15 min) et teste dans « ลองคุยกับบอท ».
+3. Il colle le webhook dans LINE Developers et relie son LINE (code 6 chiffres) pour les alertes et rapports.
+Chaque commerce a son webhook, ses clés LINE, ses données (isolation par `client_id`, testée).
 
-## 6. Comment ça répond
-Ordre : STOP → réponse promo → réservation en cours → nouvelle réservation → FAQ du patron → plat cité → horaires / adresse /
-téléphone / menu / prix / humain / promo → FAQ approchante → **IA gratuite (si activée)** → repli poli + signalement au patron.
-Le moteur n'invente **jamais** un prix : les réponses IA contenant un prix absent du menu sont rejetées.
-Réservation : date → heure → nombre → nom, avec contrôles (jour fermé, heure passée, hors horaires, > 30 personnes → un humain).
-Les réservations arrivent « en attente » : le patron confirme dans l'admin (le robot n'a pas accès à un vrai planning de tables).
+## 6. Comment ça marche (fiabilité)
+`LINE → webhook (signature, 200 immédiat) → file d'attente durable → worker → moteur → réponse (reply, sinon push)`.
+Aucun message perdu si le serveur redémarre, doublons ignorés, un client servi dans l'ordre, IA lente sans bloquer le serveur, journaux JSON dans `logs/app.log`.
+Moteur : STOP → promo → annulation → réservation en cours → changer/annuler/réserver → « ok/👍 » → FAQ → plat → recommandations → horaires (par jour) / adresse /
+téléphone / menu / prix / humain → FAQ approchante → IA gratuite → repli poli + signalement au patron. Le thaï suit la grammaire (ค่ะ affirmatif, คะ pour les questions, ครับ si homme).
 
-### IA gratuite (facultatif)
-Dans `.env` : `LLM_PROVIDER=ollama` (local, `ollama pull qwen2.5:3b`) ou `groq|together|huggingface` + `LLM_API_KEY` (clé gratuite du fournisseur).
+## 7. Comment vendre ce produit à un restaurateur
+Voir **`GUIDE-VENTE.md`** (script de démo en 3 minutes, phrases en thaï, arguments, objections, prix, où trouver les premiers clients).
+Résumé : « Vos clients écrivent le soir quand vous êtes fermé : le bot répond et prend la réservation, vous recevez le résumé à 21h. »
+Prix de départ à tester : installation 1 000 ฿ (offerte le 1er mois) + **299 ฿/mois** (Lite) ou **590 ฿/mois** (réservations + rappels + rapport).
 
-## 7. Incertitudes documentées (à vérifier avant de vendre)
-- **Quotas LINE** : les réponses (*reply*) ne comptent pas dans le quota de messages, mais les *push* (rapport quotidien, alertes patron)
-  y comptent. Le plan gratuit du compte officiel limite les messages envoyés par mois ; vérifiez la page tarifs LINE OA actuelle.
-- **Modèles/offres gratuits** : les noms de modèles (`llama-3.1-8b-instant`, etc.), URL et limites des offres gratuites changent souvent.
-  Les valeurs par défaut de `app/engine/llm.py` sont des points de départ ; fixez `LLM_MODEL` / `LLM_BASE_URL`. En cas d'échec, le robot retombe sur la réponse de repli.
-- **Thaï** : l'analyse est à base de règles (heures « 2 ทุ่ม », dates bouddhistes, chiffres thaïs) : testée sur la démo, à enrichir avec les vraies conversations de chaque client (ajouter des mots-clés FAQ).
-- **Hébergement gratuit** (Render free…) : disque non persistant et mise en veille → seulement pour démos.
-- **Sécurité** : les clés LINE sont stockées en clair dans SQLite (chiffrement = phase 2) ; protégez le serveur et la sauvegarde. Les clés admin sont stockées hachées.
-- **PDPA** : la collecte d'ID LINE + promos repose sur un consentement explicite (« รับโปร » / STOP). Informez le commerçant de ses obligations.
+## 8. Incertitudes documentées (à vérifier avant de vendre)
+- **Pas encore testé avec un vrai compte LINE** : le code suit la doc officielle (Messaging API : reply/push/profile/signature) et est couvert par tests simulés.
+- **Quotas LINE** : les *push* (rapport du soir, rappels, alertes) comptent dans le quota du plan du compte officiel (le plan gratuit est limité) ; les *reply* sont
+  prévues pour ne pas compter, mais vérifiez la page tarifs LINE OA actuelle. Un jeton `reply` expiré déclenche un `push` de repli.
+- **Modèles/offres gratuits** : noms (`llama-3.1-8b-instant`…), URL et limites changent ; fixez `LLM_MODEL`/`LLM_BASE_URL`, vérifiez chez le fournisseur.
+- **Thaï** : règles testées sur ~60 phrases ; chaque client ajoutera ses mots-clés FAQ ; relecture par un natif des textes de `replies.py` recommandée.
+- **Hébergement gratuit** (Render free) : disque non persistant et veille → démos seulement.
+- **Sécurité** : clés LINE en clair dans SQLite (chiffrement = phase 3). Clés admin hachées, anti brute-force, en-têtes CSP, signature LINE obligatoire.
+- **PDPA** : consentement explicite pour les promos, effacement d'un client en un clic, purge des messages après `RETENTION_DAYS`.
 
-## 8. Licence & limites
-Prototype complet mais v1 : pas de multi-utilisateurs par commerce, pas de messages riches (Flex/rich menu), pas d'images entrantes (réponse polie). Voir `PROGRESS.md` (phase 2) et `IDEAS.md`.
+## 9. Limites v2
+Pas de multi-utilisateurs par commerce, ni messages riches (Flex/rich menu), ni images entrantes (réponse polie), ni paiement. Voir `PROGRESS.md` (phase 3) et `IDEAS.md`.

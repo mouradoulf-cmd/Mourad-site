@@ -1,41 +1,39 @@
 <!doctype html>
-<html lang="en">
+<html lang="th">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>LINE Agent — Admin</title>
+<meta name="theme-color" content="#06c755">
+<title>แอดมินแชทบอท LINE</title>
 <link rel="stylesheet" href="admin.css">
 </head>
 <body>
 <div id="login" hidden>
   <div class="card">
-    <h2 data-i="login">Sign in</h2>
-    <label for="slug">Shop ID (slug)</label><input id="slug" autocapitalize="none" autocomplete="username">
-    <label for="key">Admin key</label><input id="key" type="password" autocomplete="current-password" placeholder="lk_...">
-    <p id="loginerr" class="err"></p>
-    <button class="primary" id="loginbtn" style="width:100%">Sign in</button>
-    <p class="muted">The admin key was shown once when the shop was created.</p>
+    <div class="logo" aria-hidden="true">💬</div>
+    <h2 id="l-title" style="text-align:center"></h2>
+    <p class="sub" id="l-sub" style="text-align:center"></p>
+    <label for="slug" id="l-slug"></label><input id="slug" autocapitalize="none" autocomplete="username" spellcheck="false">
+    <label for="key" id="l-key"></label><input id="key" type="password" autocomplete="current-password" placeholder="lk_…">
+    <p id="loginerr" class="err" role="alert"></p>
+    <button class="primary big" id="loginbtn"></button>
+    <p class="muted" id="l-help" style="margin-bottom:0"></p>
   </div>
+  <p style="text-align:center"><button class="sm" id="l-lang">English / ไทย</button></p>
 </div>
 
 <div id="app" hidden>
-<header><h1 id="shopname">…</h1>
-  <div class="row" style="flex:none"><select id="ui" aria-label="Language" style="width:auto"><option value="en">EN</option><option value="th">ไทย</option></select>
-  <button id="logout">Logout</button></div></header>
-<nav id="tabs"></nav>
+<header><div><h1 id="shopname">…</h1><span class="chip off" id="status"></span></div>
+  <div class="row tight"><button class="sm" id="ui" aria-label="Language">EN</button><button class="sm" id="logout"></button></div></header>
+<nav id="tabs" aria-label="menu"></nav>
 <main>
-  <section id="t-dash"></section>
-  <section id="t-shop" hidden></section>
-  <section id="t-menu" hidden></section>
-  <section id="t-faq" hidden></section>
-  <section id="t-book" hidden></section>
-  <section id="t-cust" hidden></section>
-  <section id="t-test" hidden></section>
-  <section id="t-line" hidden></section>
+  <section id="t-dash"></section><section id="t-shop" hidden></section><section id="t-menu" hidden></section>
+  <section id="t-faq" hidden></section><section id="t-book" hidden></section><section id="t-cust" hidden></section>
+  <section id="t-test" hidden></section><section id="t-line" hidden></section>
 </main>
 </div>
-<div id="toast" role="status"></div>
+<div id="toast" role="status" aria-live="polite"></div>
 <script src="admin.js"></script>
 </body>
 </html>

@@ -10,7 +10,7 @@ import re
 from datetime import date, datetime, time, timedelta
 
 from .base import Business, Faq, MenuItem
-from .nlp import has, normalize
+from .nlp import THAI_RE, has, normalize
 
 DAY_TH = ["จ.", "อ.", "พ.", "พฤ.", "ศ.", "ส.", "อา."]
 DAY_TH_FULL = ["จันทร์", "อังคาร", "พุธ", "พฤหัสบดี", "ศุกร์", "เสาร์", "อาทิตย์"]
@@ -26,6 +26,8 @@ def _hm(value: str) -> time:
 
 def open_window(b: Business, d: date) -> tuple[datetime, datetime] | None:
     """Fenêtre d'ouverture (début, fin) pour le jour d (fin = lendemain si on ferme après minuit)."""
+    if d.isoformat() in b.closures:          # fermeture exceptionnelle (Songkran, vacances…)
+        return None
     spec = b.hours.get(d.weekday())
     if not spec:
         return None
@@ -158,20 +160,33 @@ def price_text(price: float | None) -> str:
 _STOP = {"with", "and", "the", "for", "from", "fresh"}
 
 
+def _lcs(a: str, b: str) -> int:
+    """Longueur de la plus longue sous-chaîne commune (le thaï n'a pas d'espaces : « ผัดไทย » ⊂ « ผัดไทยกุ้งสด »)."""
+    if not a or not b:
+        return 0
+    return difflib.SequenceMatcher(None, a, b, autojunk=False).find_longest_match(0, len(a), 0, len(b)).size
+
+
 def find_items(b: Business, text_n: str, limit: int = 5) -> list[MenuItem]:
-    """Plats cités dans le message (nom thaï en sous-chaîne, nom anglais par mots, tolérance de faute)."""
+    """Plats cités dans le message : nom entier, nom thaï partiel (≥ 4 caractères et ≥ 50 % du nom),
+    mots du nom anglais (≥ 2 mots communs, tolérance de faute)."""
     tokens = [t for t in re.split(r"[^a-z0-9ก-๙]+", text_n) if len(t) >= 3]
     scored: list[tuple[float, MenuItem]] = []
     for it in b.menu:
         score = 0.0
         for nm in (it.name_th, it.name_en):
             nm_n = normalize(nm)
-            if len(nm_n) < 2:
+            if len(nm_n) < 3:
                 continue
             if nm_n in text_n:
                 score = max(score, 3 + len(nm_n) / 100)
                 continue
-            core = re.sub(r"\(.*?\)", " ", nm_n)            # « Som Tam Thai (papaya salad) » → « som tam thai »
+            core = re.sub(r"\(.*?\)", " ", nm_n).strip()      # « Som Tam Thai (papaya salad) » → « som tam thai »
+            if THAI_RE.search(core):
+                size = _lcs(core, text_n)
+                if size >= 4 and size / len(core) >= 0.5:
+                    score = max(score, 2 + size / len(core))
+                continue
             name_tokens = [t for t in re.split(r"[^a-z0-9ก-๙]+", core) if len(t) >= 3 and t not in _STOP]
             if not name_tokens:
                 continue
@@ -181,6 +196,9 @@ def find_items(b: Business, text_n: str, limit: int = 5) -> list[MenuItem]:
         if score > 0:
             scored.append((score, it))
     scored.sort(key=lambda x: -x[0])
+    if scored:                                   # ne garde que les meilleurs (évite « pad thai » + un plat voisin)
+        top = scored[0][0]
+        scored = [x for x in scored if x[0] >= top - 0.25]
     return [it for _, it in scored[:limit]]
 
 
@@ -242,6 +260,10 @@ def facts_for_llm(b: Business, now: datetime) -> str:
         parts.append(f"Address: {b.address}")
     if b.phone:
         parts.append(f"Phone: {b.phone}")
+    if b.notice:
+        parts.append(f"Announcement: {b.notice}")
+    if b.closures:
+        parts.append("Closed on: " + ", ".join(sorted(b.closures)))
     if has_hours(b):
         parts.append("Opening hours:\n" + hours_lines(b, "en"))
         parts.append("Open right now: " + ("yes" if is_open(b, now) else "no"))
@@ -253,3 +275,18 @@ def facts_for_llm(b: Business, now: datetime) -> str:
     if b.faqs:
         parts.append("FAQ:\n" + "\n".join(f"Q: {f.question}\nA: {f.answer}" for f in b.faqs[:30]))
     return "\n".join(parts)
+
+
+# ----------------------------------------------------------------------------- recommandations
+def featured_items(b: Business) -> list[MenuItem]:
+    return [it for it in b.menu if it.featured and it.available]
+
+
+def cheapest_items(b: Business, n: int = 4) -> list[MenuItem]:
+    priced = [it for it in b.menu if it.available and it.price is not None]
+    return sorted(priced, key=lambda it: it.price)[:n]
+
+
+def items_text(items: list[MenuItem], lang: str) -> str:
+    return "\n".join(f"• {item_name(it, lang)}" + (f" — {price_text(it.price)}" if it.price is not None else "")
+                     for it in items)

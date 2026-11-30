@@ -1,54 +1,107 @@
-"""Planificateur minimal : envoie le rapport du jour au patron (LINE push) à l'heure choisie.
+"""Tâches périodiques (toutes les minutes) : rapport du soir au patron, rappels la veille aux clients, purge.
 
-Un fil d'arrière-plan vérifie chaque minute. L'anti-doublon est en mémoire : après un redémarrage dans la
-même heure, un rapport pourrait être renvoyé une fois (acceptable). Alternative sans fil : cron + scripts/send_daily_reports.py.
+Chaque tâche est « réclamée » dans la table job_log (client, type, jour) AVANT l'envoi : jamais de doublon, même avec
+plusieurs processus, et RATTRAPAGE si le serveur était éteint à l'heure prévue (la tâche part dès que l'heure est passée).
+Si l'envoi échoue, la réclamation est retirée et la tâche sera retentée à la minute suivante.
 """
 from __future__ import annotations
 
 import logging
 import threading
-import time
+from datetime import datetime, timedelta
 
 from .. import config, db
-from ..channels.line import LineChannel
-from . import conversation, reports
+from . import conversation, queue, reports, reservations
 
 log = logging.getLogger("line_agent.scheduler")
-_sent: set[tuple[int, str]] = set()
 _stop = threading.Event()
+_thread: threading.Thread | None = None
 
 
-def send_reports(force: bool = False, channel_factory=None) -> int:
-    """Envoie le rapport aux patrons dont c'est l'heure (ou tous si force). Renvoie le nombre envoyé."""
-    sent = 0
-    hour_cfg = config.settings.daily_report_hour
+def _claim(client_id: int, kind: str, day: str) -> bool:
+    return db.execute_rowcount("INSERT OR IGNORE INTO job_log(client_id,kind,day) VALUES(?,?,?)", (client_id, kind, day)) == 1
+
+
+def _release(client_id: int, kind: str, day: str) -> None:
+    db.execute("DELETE FROM job_log WHERE client_id=? AND kind=? AND day=?", (client_id, kind, day))
+
+
+def send_reports(force: bool = False, now: datetime | None = None) -> int:
+    """Rapport du jour aux patrons dont l'heure est passée (ou tous si force). Renvoie le nombre envoyé."""
+    sent, hour_cfg = 0, config.settings.daily_report_hour
     for client in db.rows("SELECT * FROM clients WHERE notify_owner=1 AND owner_line_user_id<>''"):
-        now = conversation.local_now(client)
-        key = (client["id"], now.date().isoformat())
-        if not force and (hour_cfg < 0 or now.hour != hour_cfg or key in _sent):
+        local = now or conversation.local_now(client)
+        day = local.date().isoformat()
+        if not force and (hour_cfg < 0 or local.hour < hour_cfg):
             continue
-        rep = reports.build_report(client["id"], now.date(), client["default_lang"])
+        if not force and not _claim(client["id"], "report", day):
+            continue
+        rep = reports.build_report(client["id"], local.date(), client["default_lang"])
         text = reports.format_report(rep, client["name"], client["default_lang"])
-        ch = channel_factory(client) if channel_factory else LineChannel(client["line_access_token"])
-        if ch.push(client["owner_line_user_id"], text):
-            _sent.add(key)
+        if queue.channel_factory(client).push(client["owner_line_user_id"], text):
             sent += 1
+        elif not force:
+            _release(client["id"], "report", day)
     return sent
+
+
+def send_reminders(now: datetime | None = None) -> int:
+    """Rappel la veille (bookings faits au moins un jour avant, non annulés, une seule fois)."""
+    sent, hour_cfg = 0, config.settings.reminder_hour
+    if hour_cfg < 0:
+        return 0
+    for client in db.rows("SELECT * FROM clients WHERE reminders_enabled=1"):
+        local = now or conversation.local_now(client)
+        if local.hour < hour_cfg:
+            continue
+        tomorrow = (local.date() + timedelta(days=1)).isoformat()
+        due = db.rows("SELECT id FROM reservations WHERE client_id=? AND rdate=? AND status<>'cancelled' "
+                      "AND reminder_sent=0 AND local_date<? AND customer_id IS NOT NULL",
+                      (client["id"], tomorrow, local.date().isoformat()))
+        for r in due:
+            if reservations.notify_customer(r["id"], "reminder"):
+                sent += 1
+            db.execute("UPDATE reservations SET reminder_sent=1 WHERE id=?", (r["id"],))   # on ne réessaie pas à l'infini
+    return sent
+
+
+def purge(now: datetime | None = None) -> int:
+    """Une fois par jour : supprime les anciens messages (rétention PDPA) et l'historique de la file."""
+    days = config.settings.retention_days
+    today = (now or datetime.now()).date().isoformat()
+    if not _claim(0, "purge", today):
+        return 0
+    removed = queue.purge()
+    if days > 0:
+        cutoff = ((now or datetime.now()).date() - timedelta(days=days)).isoformat()
+        removed += db.execute_rowcount("DELETE FROM messages WHERE local_date<?", (cutoff,))
+    return removed
+
+
+def run_due(now: datetime | None = None) -> dict:
+    return {"reports": send_reports(now=now), "reminders": send_reminders(now=now), "purged": purge(now=now)}
 
 
 def _loop() -> None:
     while not _stop.wait(60):
         try:
-            send_reports()
+            run_due()
         except Exception:
-            log.exception("daily report loop error")
+            log.exception("scheduler error")
 
 
 def start() -> None:
-    if config.settings.daily_report_hour < 0:
+    global _thread
+    if _thread or not config.settings.worker:
         return
-    threading.Thread(target=_loop, name="daily-reports", daemon=True).start()
+    _stop.clear()
+    _thread = threading.Thread(target=_loop, name="scheduler", daemon=True)
+    _thread.start()
 
 
 def stop() -> None:
+    global _thread
     _stop.set()
+    if _thread:
+        _thread.join(timeout=3)
+    _thread = None
