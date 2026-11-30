@@ -141,8 +141,10 @@
   var store = { get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
                 set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
   var langs = M.langs, ol = M.origLang || M.defaultLang || langs[0];
+  var LK = M.forceDefaultLang ? "nm-menu-lang-" + M.slug : "nm-menu-lang"; // owner-facing demos: open in the venue's own language first
   var qLang = new URLSearchParams(location.search).get("lang");
   var suggested = (function () {
+    if (M.forceDefaultLang) return M.defaultLang || langs[0];
     var navs = navigator.languages || [navigator.language || ""];
     for (var i = 0; i < navs.length; i++) {
       var full = String(navs[i]).toLowerCase(), l = full.slice(0, 2);
@@ -152,7 +154,7 @@
     }
     return M.defaultLang || langs[0];
   })();
-  var lang = (qLang && langs.indexOf(qLang) > -1) ? qLang : (langs.indexOf(store.get("nm-menu-lang")) > -1 ? store.get("nm-menu-lang") : suggested);
+  var lang = (qLang && langs.indexOf(qLang) > -1) ? qLang : (langs.indexOf(store.get(LK)) > -1 ? store.get(LK) : suggested);
   var KEY = "nm-menu-" + M.slug;
   var sel = {}; try { sel = JSON.parse(store.get(KEY + "-sel") || "{}") || {}; } catch (e) { sel = {}; }
   var alg = []; try { alg = JSON.parse(store.get(KEY + "-alg") || "[]") || []; } catch (e) { alg = []; }
@@ -358,7 +360,7 @@
     var b = e.target.closest("[data-pick],[data-add],[data-dish],[data-open],[data-close],[data-lang],[data-a],[data-q],[data-go],[data-wclose],[data-turn],[data-spice],[data-show],[data-clear],[data-areset]");
     if (!b) return;
     if (b.hasAttribute("data-pick")) {
-      var l = b.getAttribute("data-pick"); store.set("nm-menu-lang", l);
+      var l = b.getAttribute("data-pick"); store.set(LK, l);
       if (l !== lang) { lang = l; render(); }
       var first = document.getElementById(M.sections[0].id);
       requestAnimationFrame(function () { scrollTo({ top: first.getBoundingClientRect().top + scrollY - 70, behavior: "smooth" }); });
@@ -370,7 +372,7 @@
     if (b.hasAttribute("data-close")) { closeSheet(); return; }
     if (b.hasAttribute("data-lang")) {
       var y = M.sections[Math.max(cur, 0)].id, atTop = scrollY < innerHeight * 0.5;
-      lang = b.getAttribute("data-lang"); store.set("nm-menu-lang", lang); closeSheet(true); render();
+      lang = b.getAttribute("data-lang"); store.set(LK, lang); closeSheet(true); render();
       if (!atTop) { var el = document.getElementById(y); scrollTo(0, el.getBoundingClientRect().top + scrollY - 70); }
       return;
     }

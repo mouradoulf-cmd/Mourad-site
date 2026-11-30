@@ -1,0 +1,85 @@
+# Photo credits (illustrations, free licences — Wikimedia Commons / Unsplash; reviewed by eye)
+
+- ph-acai-bowl-0: Berries Galore Acai Bowl (30276166867).jpg — Ella Olsson — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Berries_Galore_Acai_Bowl_(30276166867).jpg
+- ph-avotoast-0: Avocado toast.jpg — Pequeño mar — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Avocado_toast.jpg
+- ph-bagel-egg-0: BEC Sandwich on Everything Bagel.jpg — Ilikefood — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:BEC_Sandwich_on_Everything_Bagel.jpg
+- ph-bagel-veg-0: Bagel with lettuce, sprouts and avocado 150130 AW.jpg — Alice Wiegand — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Bagel_with_lettuce,_sprouts_and_avocado_150130_AW.jpg
+- ph-blueberry-smoothie-0: Blueberry Smoothie.jpg — FitTasteTic (Jonas Zeschke) — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Blueberry_Smoothie.jpg
+- ph-brie-sandwich-0: Bacon, Brie & Caramelised Onion Toastie - Brooklands Cafe 2026-05-15.jpg — Andy Li (Onthewings) — CC0 — https://commons.wikimedia.org/wiki/File:Bacon,_Brie_&_Caramelised_Onion_Toastie_-_Brooklands_Cafe_2026-05-15.jpg
+- ph-bruschetta-1: Bruschetta with tomato and basil dishes.jpg — CNEcija12345 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Bruschetta_with_tomato_and_basil_dishes.jpg
+- ph-caprese-sandwich-0: Caprese - toastable 2024-11-27.jpg — Andy Li (Onthewings) — CC0 — https://commons.wikimedia.org/wiki/File:Caprese_-_toastable_2024-11-27.jpg
+- ph-chef-salad-0: Chef Salad at Basket Shack, Canton GA.jpg — John Phelan (Faolin42) — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Chef_Salad_at_Basket_Shack,_Canton_GA.jpg
+- ph-chicken-schnitzel-0: Hähnchenschnitzel 2.jpg — Schnobby — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hähnchenschnitzel_2.jpg
+- ph-chickensalad-0: Caesar Salad & Grilled Chicken (30548011308).jpg — Prayitno — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Caesar_Salad_&_Grilled_Chicken_(30548011308).jpg
+- ph-cordonbleu-2: Hühner-Cordon bleu (Wien).jpg — Christian Michelides — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hühner-Cordon_bleu_(Wien).jpg
+- ph-croissant-egg-0: EPCOT Sunshine Seasons Breakfast Croissant (264169973).jpg — Edward Russell (meshmar2) — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:EPCOT_Sunshine_Seasons_Breakfast_Croissant_(264169973).jpg
+- ph-croque-madame-0: Croque Madame - Milfey Patisserie 2026-03-02.jpg — Andy Li (Onthewings) — CC0 1.0 — https://commons.wikimedia.org/wiki/File:Croque_Madame_-_Milfey_Patisserie_2026-03-02.jpg
+- ph-currywurst-1: Currywurst Pommes.JPG — Benreis — CC BY-SA 3.0 (multi: GFDL) — https://commons.wikimedia.org/wiki/File:Currywurst_Pommes.JPG
+- ph-dragonfruit-bowl-0: Dragon fruit breakfast bowl (43564320735).jpg — Ella Olsson — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Dragon_fruit_breakfast_bowl_(43564320735).jpg
+- ph-eggs-benedict-0: Egg Benedict with smoked salmon at Baker & Spice by Wagas (20250306102946).jpg — N509FZ — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Egg_Benedict_with_smoked_salmon_at_Baker_&_Spice_by_Wagas_(20250306102946).jpg
+- ph-eggs-benedict-1: Eggs-Benedict-With-Smoked-Salmon-2010.jpg — Kham Tran - www.khamtran.com — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Eggs-Benedict-With-Smoked-Salmon-2010.jpg
+- ph-eggs-florentine-1: Eggs Florentine - Tutti Frutti Kitchen 2024-07-04.jpg — Andy Li (Onthewings) — CC0 1.0 — https://commons.wikimedia.org/wiki/File:Eggs_Florentine_-_Tutti_Frutti_Kitchen_2024-07-04.jpg
+- ph-eggs-royale-0: Eggs Benedict with smoked salmon.jpg — Glen MacLarty — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Eggs_Benedict_with_smoked_salmon.jpg
+- ph-englishbreakfast-0: Full English Breakfast - Foodilic 2024-01-29.jpg — Andy Li — CC0 — https://commons.wikimedia.org/wiki/File:Full_English_Breakfast_-_Foodilic_2024-01-29.jpg
+- ph-erdinger-dunkel-0: Erdinger.Dunkel.JPG — LeeKeoma — CC0 — https://commons.wikimedia.org/wiki/File:Erdinger.Dunkel.JPG
+- ph-farmer-breakfast-0: Bauernfrühstück (1).JPG — Dr. Bernd Gross — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Bauernfrühstück_(1).JPG
+- ph-farmer-omelette-bf-0: Bauernfrühstück (2).JPG — Dr. Bernd Gross — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Bauernfrühstück_(2).JPG
+- ph-french-toast-0: French toast 001.jpg — Ocdp — CC0 1.0 — https://commons.wikimedia.org/wiki/File:French_toast_001.jpg
+- ph-frikadelle-0: Fleischküchle mit Kartoffelsalat Salat Brückkanal Feucht (1).jpg — Benreis — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Fleischküchle_mit_Kartoffelsalat_Salat_Brückkanal_Feucht_(1).jpg
+- ph-granola-bowl-0: Yogurt, fruit, granola bowl (34999358091).jpg — T.Tseng — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Yogurt,_fruit,_granola_bowl_(34999358091).jpg
+- ph-hamcroissant-1: Ham and cheese croissant - Massachusetts.jpg — Daderot — CC0 — https://commons.wikimedia.org/wiki/File:Ham_and_cheese_croissant_-_Massachusetts.jpg
+- ph-jaegerschnitzel-0: 36VoS 01 Jägerschnitzel Pommes Zur Nassen Heide.jpg — Grueslayer — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:36VoS_01_Jägerschnitzel_Pommes_Zur_Nassen_Heide.jpg
+- ph-kartoffelpuffer-0: Frische, selbstgemachte Reibekuchen-8787.jpg — Raimond Spekking — CC BY-SA 4.0 (same author as 8786, licence not opened) — https://commons.wikimedia.org/wiki/File:Frische,_selbstgemachte_Reibekuchen-8787.jpg
+- ph-kartoffelpuffer-apple-1: Reibekuchen mit Apfelmus.jpg — Martin van Baal — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Reibekuchen_mit_Apfelmus.jpg
+- ph-kassler-0: Kasseler und Sauerkraut 01.jpg — Schwäbin — CC BY-SA 3.0 de — https://commons.wikimedia.org/wiki/File:Kasseler_und_Sauerkraut_01.jpg
+- ph-knackebrot-0: Knækbrød med gravad laks, friskost og havtorn (6089171004).jpg — cyclonebill — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Knækbrød_med_gravad_laks,_friskost_og_havtorn_(6089171004).jpg
+- ph-leberkas-semmel-0: Vesper - Fleischkäs mit süßem Senf und Brötchen - Bild 001.jpg — Lupus in Saxonia — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Vesper_-_Fleischkäs_mit_süßem_Senf_und_Brötchen_-_Bild_001.jpg
+- ph-leberkas-semmel-2: Leberkäsesemmel.jpg — Kobako — CC BY-SA 2.5 — https://commons.wikimedia.org/wiki/File:Leberkäsesemmel.jpg
+- ph-monte-cristo-2: Monte Cristo Sandwich-1.jpg — Visitor7 — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Monte_Cristo_Sandwich-1.jpg
+- ph-mushroom-toast-0: Mushrooms On Toast - North Laine Café 2025-09-08.jpg — Andy Li (Onthewings) — CC0 — https://commons.wikimedia.org/wiki/File:Mushrooms_On_Toast_-_North_Laine_Café_2025-09-08.jpg
+- ph-n-wiener-schnitzel-0: Wiener Schnitzel in Vienna.jpg — JIP — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Wiener_Schnitzel_in_Vienna.jpg
+- ph-n-wiener-schnitzel-1: Wiener Schnitzel at restaurant Faro, Helsinki.jpg — JIP — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Wiener_Schnitzel_at_restaurant_Faro,_Helsinki.jpg
+- ph-norwegian-breakfast-0: Frühstück Rührei Lachs.jpg — Benreis — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Frühstück_Rührei_Lachs.jpg
+- ph-nuernberger-2: Drei im Weggla.jpg — Jarlhelm — CC BY-SA 3.0 / GFDL — https://commons.wikimedia.org/wiki/File:Drei_im_Weggla.jpg
+- ph-oatmeal-fruit-0: Banana oatmeal.jpg — Shisma — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Banana_oatmeal.jpg
+- ph-omelette-cheese-0: Four cheese omelet with EVOO.jpg — Philipp Michel Reichold — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Four_cheese_omelet_with_EVOO.jpg
+- ph-omelette-ham-1: Ham & Cheddar Omelet (1) (38273841901).jpg — John Freeman — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Ham_&_Cheddar_Omelet_(1)_(38273841901).jpg
+- ph-omelette-shrimp-0: Prawns & Feta Omelette.jpg — o.tacke (Oliver Tacke) — CC0 1.0 — https://commons.wikimedia.org/wiki/File:Prawns_&_Feta_Omelette.jpg
+- ph-omelette-tomato-0: Tomato Cheese Omelette.jpg — Sumit Surai — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Tomato_Cheese_Omelette.jpg
+- ph-open-sandwich-0: Open sandwich with cheese, tomatoes and sausages.jpg — Grain — Public domain — https://commons.wikimedia.org/wiki/File:Open_sandwich_with_cheese,_tomatoes_and_sausages.jpg
+- ph-pancakes-banana-0: Pancakes with bananas and chocolate sauce.jpg — Andreas Praefcke — CC BY 3.0 / GFDL — https://commons.wikimedia.org/wiki/File:Pancakes_with_bananas_and_chocolate_sauce.jpg
+- ph-pancakes-banana-2: Banana Chocolate Pancakes (3226474219).jpg — Mack Male — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Banana_Chocolate_Pancakes_(3226474219).jpg
+- ph-pancakes-berries-0: Pancakes with strawberries and cream.jpg — Ashish (ashish100) — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Pancakes_with_strawberries_and_cream.jpg
+- ph-parma-platter-1: Prosciutto di Parma e melone.jpg — Peter Forster — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Prosciutto_di_Parma_e_melone.jpg
+- ph-parma-sandwich-0: Prosciutto sandwiches.jpg — JIP — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Prosciutto_sandwiches.jpg
+- ph-pastrami-sandwich-0: Pastrami Rubin sandwich with fries and vegetables at the Maplewood Deli & Grille in New Jersey.JPG — Tomwsulcer — CC0 1.0 — https://commons.wikimedia.org/wiki/File:Pastrami_Rubin_sandwich_with_fries_and_vegetables_at_the_Maplewood_Deli_&_Grille_in_New_Jersey.JPG
+- ph-porkchop-0: Grilled Pork Chop with Rice.jpg — Ceeseven — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Grilled_Pork_Chop_with_Rice.jpg
+- ph-potato-pancake-salmon-0: Smoked Salmon and Potato Latkes at Stanton Cafe and Bar, Brisbane.jpg — Kgbo — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Smoked_Salmon_and_Potato_Latkes_at_Stanton_Cafe_and_Bar,_Brisbane.jpg
+- ph-protein-shake-0: GLASS OF HAPPINESS.jpg — Elakkiya Loganayaki — CC0 — https://commons.wikimedia.org/wiki/File:GLASS_OF_HAPPINESS.jpg
+- ph-roastbeef-potatoes-0: AaIMG 1718 Roasbeef mit Bratkartoffeln.jpg — Xocolatl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:AaIMG_1718_Roasbeef_mit_Bratkartoffeln.jpg
+- ph-roastbeef-sandwich-0: Roast beef toasted sandwich - photo 1.jpg — Acabashi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Roast_beef_toasted_sandwich_-_photo_1.jpg
+- ph-salad-shrimpavo-0: Avocado, Shrimp, and Mango Salad (16199246763).jpg — Marie — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Avocado,_Shrimp,_and_Mango_Salad_(16199246763).jpg
+- ph-salmon-sandwich-1: Lox on Bagel, Atlanta GA.jpg — Pug50 — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Lox_on_Bagel,_Atlanta_GA.jpg
+- ph-salmoncroissant-1: Open sandwich with salmon - Mange Tout.jpg — Andy Li — CC0 — https://commons.wikimedia.org/wiki/File:Open_sandwich_with_salmon_-_Mange_Tout.jpg
+- ph-salmonsalad-0: Smoked Salmon Salad with Baby Greens (8989336091).jpg — Marie — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Smoked_Salmon_Salad_with_Baby_Greens_(8989336091).jpg
+- ph-sauerkraut-sausage-0: Sausages with sauerkraut and fried potatoes, Brewery Held Bräu.jpg — Nemracc — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Sausages_with_sauerkraut_and_fried_potatoes,_Brewery_Held_Bräu.jpg
+- ph-sauerkraut-sausage-1: Bratwurst with sauerkraut, potatoes and beer.jpg — Dominik Schwind — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Bratwurst_with_sauerkraut,_potatoes_and_beer.jpg
+- ph-schnitzel-egg-bacon-0: 36VoS 17 Holzfällerschnitzel Pommes Neue Druckerei.jpg — Grueslayer — CC BY-SA 4.0 (mushrooms+egg, no bacon) — https://commons.wikimedia.org/wiki/File:36VoS_17_Holzfällerschnitzel_Pommes_Neue_Druckerei.jpg
+- ph-schnitzel-paprika-0: Paprikaschnitzel Beilagen.jpg — Martin Bahmann — CC0 — https://commons.wikimedia.org/wiki/File:Paprikaschnitzel_Beilagen.jpg
+- ph-schnitzel-pepper-0: 36VoS 22 Pfefferrahmschnitzel Kroketten Wiechers.jpg — Grueslayer — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:36VoS_22_Pfefferrahmschnitzel_Kroketten_Wiechers.jpg
+- ph-scrambled-eggs-toast-0: New Zealand breakfast - Auckland, New Zealand.jpg — Daderot — CC0 — https://commons.wikimedia.org/wiki/File:New_Zealand_breakfast_-_Auckland,_New_Zealand.jpg
+- ph-scrambled-shrimp-0: Baby shrimp with scrambled egg.jpg — Ser Amantio di Nicolao — CC0 — https://commons.wikimedia.org/wiki/File:Baby_shrimp_with_scrambled_egg.jpg
+- ph-smoothie-mango-0: Mango Smoothie.JPG — Miansari66 — CC0 — https://commons.wikimedia.org/wiki/File:Mango_Smoothie.JPG
+- ph-smoothie-mango-bowl-0: Mango Pineapple Smoothie Bowl.jpg — Eloquent Insan — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mango_Pineapple_Smoothie_Bowl.jpg
+- ph-smoothie-orange-0: Orange Pineapple Punch.jpg — Mrudit161187 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Orange_Pineapple_Punch.jpg
+- ph-smoothie-strawberry-0: Glass of strawberry smoothie (6828826294).jpg — woodleywonderworks — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Glass_of_strawberry_smoothie_(6828826294).jpg
+- ph-spirulina-bowl-0: Smoothie bowl - blueberry.jpg — Sesily Kraight — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Smoothie_bowl_-_blueberry.jpg
+- ph-strammer-max-1: Strammer Max Potsdam.jpg — Benreis — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Strammer_Max_Potsdam.jpg
+- ph-sulze-1: Sülze Bratkartoffeln Hotel Maimühle Perl.jpg — Benreis — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Sülze_Bratkartoffeln_Hotel_Maimühle_Perl.jpg
+- ph-toast-hawaii-1: Toast Hawaii RZ.jpg — Rainer Zenz — CC BY-SA 3.0 (multi: GFDL) — https://commons.wikimedia.org/wiki/File:Toast_Hawaii_RZ.jpg
+- ph-tunasalad-1: Tuna salad, Milicz.jpg — MOs810 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Tuna_salad,_Milicz.jpg
+- ph-weissbier-0: Mai 2012 Weißbier.JPG — 4028mdk09 — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Mai_2012_Weißbier.JPG
+- ph-weisswurst-pretzel-2: Weißwurst-1.jpg — Rainer Zenz — CC BY-SA 3.0 / GFDL — https://commons.wikimedia.org/wiki/File:Weißwurst-1.jpg
+- ph-wurstsalat-2: Wurstsalat Schederndorf.jpg — Benreis — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Wurstsalat_Schederndorf.jpg
+- ph-yoghurt-fruit-1: Yogurt layers with fruit in tall personalized glasses raspberries blueberries strawberries in bowls on table (16380437271).jpg — Personal Creations — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Yogurt_layers_with_fruit_in_tall_personalized_glasses_raspberries_blueberries_strawberries_in_bowls_on_table_(16380437271).jpg
+- ph-zurich-geschnetzeltes-1: Zürcher Geschnetzeltes.jpg — Xocolatl — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Zürcher_Geschnetzeltes.jpg

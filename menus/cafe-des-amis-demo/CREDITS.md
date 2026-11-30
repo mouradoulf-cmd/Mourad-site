@@ -1,0 +1,56 @@
+# Photo credits (illustrations, free licences — Wikimedia Commons / Unsplash; reviewed by eye)
+
+- ph-beef-fillet-1: Filet de bœuf.jpg — Ɱ — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Filet_de_bœuf.jpg
+- ph-beef-wellington-1: Beef Wellington - rare, sliced.jpg — Jerry Pank — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Beef_Wellington_-_rare,_sliced.jpg
+- ph-beet-carpaccio-0: Rote-Bete-Carpaccio Berlin.jpg — Benreis — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Rote-Bete-Carpaccio_Berlin.jpg
+- ph-bigburger-1: McDonald's Triple Cheeseburger.jpg — Dr Salvus — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:McDonald's_Triple_Cheeseburger.jpg
+- ph-bolognese-2: Spaghetti Bolognese Lokal K.jpg — Superbass — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Spaghetti_Bolognese_Lokal_K.jpg
+- ph-caesar-0: A Caesar salad.jpg — Altitonantis — CC0 — https://commons.wikimedia.org/wiki/File:A_Caesar_salad.jpg
+- ph-carbonara-0: Kesselbach, Spaghetti alla carbonara.jpg — Gerda Arendt — CC0 — https://commons.wikimedia.org/wiki/File:Kesselbach,_Spaghetti_alla_carbonara.jpg
+- ph-caviar-1: Caviar, Bob Bob Ricard, Soho, London.jpg — Ewan Munro — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Caviar,_Bob_Bob_Ricard,_Soho,_London.jpg
+- ph-cheese-ravioli-0: Liat Portal for Foodie Disorder - Four cheese ravioli with cream sauce.jpg — Liat Portal / HaJunkiyada — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Four_cheese_ravioli_with_cream_sauce.jpg
+- ph-chicken-morel-0: Bistro Jeanty - April 2025 - Sarah Stierch 07.jpg — Missvain — CC0 — https://commons.wikimedia.org/wiki/File:Bistro_Jeanty_-_April_2025_-_Sarah_Stierch_07.jpg
+- ph-chicken-tenders-1: Fried Chicken strips.jpg — Mark Miller — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Fried_Chicken_strips.jpg
+- ph-crab-cake-0: Jumbo Lump Crab Cake (20800485648).jpg — Ralph Daily — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Jumbo_Lump_Crab_Cake_(20800485648).jpg
+- ph-crab-cocktail-0: Crab and avocado salad.jpg — ChildofMidnight — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Crab_and_avocado_salad.jpg
+- ph-crispy-duck-1: Peking Duck from Duck Victoria.jpg — Peachyeung316 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Peking_Duck_from_Duck_Victoria.jpg
+- ph-duck-ravioli-0: Foie gras ravioli.jpg — Jeremy Keith — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Foie_gras_ravioli.jpg
+- ph-duck-salad-0: Duck breast with salad of lettuce, red onion, olive oil, and black pepper - Massachusetts.jpg — Daderot — CC0 1.0 — https://commons.wikimedia.org/wiki/File:Duck_breast_with_salad_of_lettuce,_red_onion,_olive_oil,_and_black_pepper_-_Massachusetts.jpg
+- ph-escargots-0: Escargot à la Bourguignonne - eatingeast.jpg — eatingeast — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Escargot_à_la_Bourguignonne_-_eatingeast.jpg
+- ph-fish-chips-cda-2: Modern fish and chips (8368723726).jpg — LearningLark — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Modern_fish_and_chips_(8368723726).jpg
+- ph-foie-gras-seared-1: Foie Gras (15227913).jpg — Charles Haynes — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Foie_Gras_(15227913).jpg
+- ph-foie-gras-terrine-1: Restaurant Argi-Eder - Foie gras de canard en terrine.jpg — Tangopaso — Public domain (PD-self) — https://commons.wikimedia.org/wiki/File:Restaurant_Argi-Eder_-_Foie_gras_de_canard_en_terrine.jpg
+- ph-iberico-pork-0: Braised pork tenderloin medallions.jpg — CNEcija12345 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Braised_pork_tenderloin_medallions.jpg
+- ph-king-crab-legs-0: Alaskan King Crab Legs (3241225745).jpg — missbossy — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Alaskan_King_Crab_Legs_(3241225745).jpg
+- ph-king-crab-legs-1: King crab leg.jpg — JIP — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:King_crab_leg.jpg
+- ph-kobe-nigiri-0: Wagyu sushi 01.jpg — Asacyan — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Wagyu_sushi_01.jpg
+- ph-lamb-cutlets-0: Roasted rack of lamb with potato gratin and ratatouille main course.jpg — Wiki.cullin — CC0 — https://commons.wikimedia.org/wiki/File:Roasted_rack_of_lamb_with_potato_gratin_and_ratatouille_main_course.jpg
+- ph-lamb-rack-0: Rack of lamb cutlets dinner at Black Horse Inn, West Sussex, England.jpg — Acabashi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Rack_of_lamb_cutlets_dinner_at_Black_Horse_Inn,_West_Sussex,_England.jpg
+- ph-langoustine-0: Nephrops norvegicus (cooked tails).jpg — Hans Hillewaert — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Nephrops_norvegicus_(cooked_tails).jpg
+- ph-langoustine-1: Basket of Whole Tail Scampi - RYBKA 2024-01-25.jpg — Andy Li (Onthewings) — CC0 — https://commons.wikimedia.org/wiki/File:Basket_of_Whole_Tail_Scampi_-_RYBKA_2024-01-25.jpg
+- ph-lobster-risotto-0: Risotto with lobster, Sachsenhausen.jpg — Gerda Arendt — CC0 1.0 — https://commons.wikimedia.org/wiki/File:Risotto_with_lobster,_Sachsenhausen.jpg
+- ph-lobster-thermidor-0: Lobster Thermidor.jpg — thefoodplace.co.uk — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Lobster_Thermidor.jpg
+- ph-morel-pasta-0: Basilic restoranidagi Mushroom Fettuccine Alfredo.jpg — Sitora Oblakulova — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Basilic_restoranidagi_Mushroom_Fettuccine_Alfredo.jpg
+- ph-mushroom-tortellini-0: Tortellini con la panna.jpg — Pietro Luca Cassarino (HartemLijn) — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Tortellini_con_la_panna.jpg
+- ph-mushroomsoup-0: Bowl of Cream of Mushroom Soup.JPG — Ceeseven — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Bowl_of_Cream_of_Mushroom_Soup.JPG
+- ph-mussels-0: Cozze - Pomodoro, Worthing 2026-06-26.jpg — Andy Li — CC0 — https://commons.wikimedia.org/wiki/File:Cozze_-_Pomodoro,_Worthing_2026-06-26.jpg
+- ph-n-lobster-soup-2: Lobster Bisque in Hong Kong Fast Food Shop.jpg — Ceeseven — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Lobster_Bisque_in_Hong_Kong_Fast_Food_Shop.jpg
+- ph-n-shrimp-cocktail-1: Shrimp Cocktail.JPG — Suresh Shahi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Shrimp_Cocktail.JPG
+- ph-ny-strip-0: Chili-rubbed NY strip steak from Eddie V's in Boca Raton, Florida.jpg — Gatorfan252525 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Chili-rubbed_NY_strip_steak_from_Eddie_V's_in_Boca_Raton,_Florida.jpg
+- ph-oysters-2: Oysters served on ice.jpg — sanjay_ach — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Oysters_served_on_ice.jpg
+- ph-p-redwineglass-0: Glass of red wine.jpg — Photos Public Domain — Public domain — https://commons.wikimedia.org/wiki/File:Glass_of_red_wine.jpg
+- ph-p-sparklingglass-0: Sparkling wine - Bubbles + Brunch 2018 - Sarah Stierch 07.jpg — Sarah Stierch (Missvain) — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Sparkling_wine_-_Bubbles_+_Brunch_2018_-_Sarah_Stierch_07.jpg
+- ph-p-whitewineglass-0: A glass of white wine.jpg — BogTar201213 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:A_glass_of_white_wine.jpg
+- ph-parma-platter-1: Prosciutto di Parma e melone.jpg — Peter Forster — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Prosciutto_di_Parma_e_melone.jpg
+- ph-parma-salad-1: Prosciutto, mango, rocket , bocconcini salad, Sydney, 2026.jpg — Chris Olszewski (Kgbo) — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Prosciutto,_mango,_rocket_,_bocconcini_salad,_Sydney,_2026.jpg
+- ph-pesto-spaghetti-0: Spaghetti al pesto en décembre 2022 à Venise.jpg — Benoît Prieur — CC0 — https://commons.wikimedia.org/wiki/File:Spaghetti_al_pesto_en_décembre_2022_à_Venise.jpg
+- ph-ribeye-steak-2: Ribeye med pommes frites (4406208324).jpg — cyclonebill — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Ribeye_med_pommes_frites_(4406208324).jpg
+- ph-roast-chicken-plate-0: Pan Roasted Chicken Breasts, Garlic Mashed Potatoes, Fiddlehead Ferns and Sauce Supreme.jpg — John Herschell — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Pan_Roasted_Chicken_Breasts,_Garlic_Mashed_Potatoes,_Fiddlehead_Ferns_and_Sauce_Supreme.jpg
+- ph-salmon-trout-0: Grilled plated salmon fillet.jpg — DanaTentis — CC0 1.0 — https://commons.wikimedia.org/wiki/File:Grilled_plated_salmon_fillet.jpg
+- ph-scallops-1: Pan Seared Scallops from the Elora Mill Hotel Restaurant.jpg — Gogerr — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Pan_Seared_Scallops_from_the_Elora_Mill_Hotel_Restaurant.jpg
+- ph-stuffed-pepper-1: Quinoa stuffed peppers.jpg — Mark Bonica — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Quinoa_stuffed_peppers.jpg
+- ph-truffle-fettuccine-0: Tagliatelle al tartufo.jpg — GastRomagna — CC0 — https://commons.wikimedia.org/wiki/File:Tagliatelle_al_tartufo.jpg
+- ph-veal-medallion-0: Македонски оброк од телешко месо со пире.jpg — Делфина — CC0 — https://commons.wikimedia.org/wiki/File:Македонски_оброк_од_телешко_месо_со_пире.jpg
+- ph-wagyu-fillet-0: Yonezawa Beef Steak.jpg — Totti — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Yonezawa_Beef_Steak.jpg
+- ph-wagyu-fillet-1: Hitachi Beef on the dish.jpg — Miyuki Meinaka — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hitachi_Beef_on_the_dish.jpg
+- ph-watermelon-feta-1: Watermelon Vegan Feta Salad (10695235746).jpg — Stephanie (veganLazySmurf) — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Watermelon_Vegan_Feta_Salad_(10695235746).jpg
