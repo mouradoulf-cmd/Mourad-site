@@ -1,0 +1,180 @@
+# Photo credits (illustrations, free licences — Wikimedia Commons / Unsplash; reviewed by eye)
+
+- ph-acai-bowl-0: Berries Galore Acai Bowl (30276166867).jpg — Ella Olsson — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Berries_Galore_Acai_Bowl_(30276166867).jpg
+- ph-affogato-0: Affogato al caffè in Südtirol.jpg — RudolfSimon — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Affogato_al_caffè_in_Südtirol.jpg
+- ph-aperol-spritz-0: Aperol Spritz - July 2024 - Sarah Stierch.jpg — Missvain — CC0 — https://commons.wikimedia.org/wiki/File:Aperol_Spritz_-_July_2024_-_Sarah_Stierch.jpg
+- ph-avotoast-0: Avocado toast.jpg — Pequeño mar — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Avocado_toast.jpg
+- ph-banana-bread-1: Banana bread slices.jpg — Shisma — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Banana_bread_slices.jpg
+- ph-banana-smoothie-0: Banana smoothie with weetbix.jpeg — Maryjeanne.li — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Banana_smoothie_with_weetbix.jpeg
+- ph-beer-burger-0: Chipotle burger and beer at Speakeasy Finlayson.jpg — JIP — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Chipotle_burger_and_beer_at_Speakeasy_Finlayson.jpg
+- ph-beer-can-0: Three British craft brewery beer cans.jpg — JIP — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Three_British_craft_brewery_beer_cans.jpg
+- ph-beet-juice-0: Beetroot juice homemade.jpg — Dhivya Bharathi Official — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Beetroot_juice_homemade.jpg
+- ph-berry-smoothie-0: Red berry smoothie in a jar (23698836144).jpg — Pixel.la Free Stock Photos — CC0 — https://commons.wikimedia.org/wiki/File:Red_berry_smoothie_in_a_jar_(23698836144).jpg
+- ph-bigburger-1: McDonald's Triple Cheeseburger.jpg — Dr Salvus — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:McDonald's_Triple_Cheeseburger.jpg
+- ph-bintang-1: BintangBeer.JPG — Chitrapa / Peter Rimar — Public domain — https://commons.wikimedia.org/wiki/File:BintangBeer.JPG
+- ph-bloody-mary-2: Bloody Mary - Baton Rouge Louisiana.jpg — Beau B — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Bloody_Mary_-_Baton_Rouge_Louisiana.jpg
+- ph-blt-0: BLT-sandwich-1.jpg — Evelyn-rose — CC0 — https://commons.wikimedia.org/wiki/File:BLT-sandwich-1.jpg
+- ph-bolognese-2: Spaghetti Bolognese Lokal K.jpg — Superbass — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Spaghetti_Bolognese_Lokal_K.jpg
+- ph-breakfast-burrito-0: New Mexican breakfast burrito.jpg — Nurban — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:New_Mexican_breakfast_burrito.jpg
+- ph-breakfast-muffin-0: Bacon & Egg Muffin, Aroma Café Northbridge, 2026 (01).jpg — Bahnfrend — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Bacon_&_Egg_Muffin,_Aroma_Café_Northbridge,_2026_(01).jpg
+- ph-bruschetta-1: Bruschetta with tomato and basil dishes.jpg — CNEcija12345 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Bruschetta_with_tomato_and_basil_dishes.jpg
+- ph-buddha-bowl-1: Healthy Vegan Buddha Bowl.jpg — FitTasteTic — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Healthy_Vegan_Buddha_Bowl.jpg
+- ph-buddha-bowl-2: BuddhaBowlLot.jpg — PizzaMan — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:BuddhaBowlLot.jpg
+- ph-burrata-2: Burrata - Nanninella.jpg — Andy Li — CC0 — https://commons.wikimedia.org/wiki/File:Burrata_-_Nanninella.jpg
+- ph-caesar-wrap-1: Crispy Chick'n Caesar Wrap.jpg — Mx. Granger — CC0 1.0 — https://commons.wikimedia.org/wiki/File:Crispy_Chick'n_Caesar_Wrap.jpg
+- ph-caesarchicken-0: Chicken Caesar Salad - Amo 2026-04-11.jpg — Andy Li — CC0 — https://commons.wikimedia.org/wiki/File:Chicken_Caesar_Salad_-_Amo_2026-04-11.jpg
+- ph-caipirinha-0: Caipirinha with lime.jpg — rawpixel.com — CC0 — https://commons.wikimedia.org/wiki/File:Caipirinha_with_lime.jpg
+- ph-calamari-1: Calamari fritti - Enzo's 2026-05-05.jpg — Andy Li — CC0 — https://commons.wikimedia.org/wiki/File:Calamari_fritti_-_Enzo's_2026-05-05.jpg
+- ph-carbonara-0: Kesselbach, Spaghetti alla carbonara.jpg — Gerda Arendt — CC0 — https://commons.wikimedia.org/wiki/File:Kesselbach,_Spaghetti_alla_carbonara.jpg
+- ph-carrot-cake-0: Carrot cake - Milfey Patisserie 2026-09-07.jpg — Andy Li (Onthewings) — CC0 1.0 — https://commons.wikimedia.org/wiki/File:Carrot_cake_-_Milfey_Patisserie_2026-09-07.jpg
+- ph-chai-latte-1: Masala Chai.jpg — Ganesh Mohan T — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Masala_Chai.jpg
+- ph-cheesecake-2: Plain New York-style cheesecake.JPG — Dllu — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Plain_New_York-style_cheesecake.JPG
+- ph-chia-pudding-0: Chia pudding with coconut milk and berries (KETO, LCHF, Low Carb, Gluten free, FIT) - 52774529156.jpg — Ewelina Podrez-Siama — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Chia_pudding_with_coconut_milk_and_berries_(KETO,_LCHF,_Low_Carb,_Gluten_free,_FIT)_-_52774529156.jpg
+- ph-chickenburger-1: Fried chicken burger .jpg — Kurt Kaiser — CC0 — https://commons.wikimedia.org/wiki/File:Fried_chicken_burger_.jpg
+- ph-chickenparm-0: Chicken Parmigiana, Bar Apothecary, 2026 (01).jpg — Bahnfrend — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Chicken_Parmigiana,_Bar_Apothecary,_2026_(01).jpg
+- ph-chocolate-nemesis-0: Flourless Chocolate Cake - Sugardough 2025-07-01.jpg — Andy Li (Onthewings) — CC0 1.0 — https://commons.wikimedia.org/wiki/File:Flourless_Chocolate_Cake_-_Sugardough_2025-07-01.jpg
+- ph-cider-0: JK Scrumpy cider bottle and glass.jpg — Scewing — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:JK_Scrumpy_cider_bottle_and_glass.jpg
+- ph-cinnamon-roll-1: Cinnamon roll in Stockholm.jpg — Kritzolina — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Cinnamon_roll_in_Stockholm.jpg
+- ph-coconut-fresh-0: Coconut Drink (Unsplash).jpg — Alexander Mils (alexandermils) — CC0 — https://commons.wikimedia.org/wiki/File:Coconut_Drink_(Unsplash).jpg
+- ph-cold-brew-0: Iced cold brew coffee.jpg — Roland Tanglao — CC0 — https://commons.wikimedia.org/wiki/File:Iced_cold_brew_coffee.jpg
+- ph-corn-fritters-0: Corn fritters with joghurt coriander dip.jpg — o.tacke — CC0 1.0 — https://commons.wikimedia.org/wiki/File:Corn_fritters_with_joghurt_coriander_dip.jpg
+- ph-croissant-2: Croissants au beurre (18953292873).jpg — Herry Wibisono — CC0 — https://commons.wikimedia.org/wiki/File:Croissants_au_beurre_(18953292873).jpg
+- ph-croque-madame-0: Croque Madame - Milfey Patisserie 2026-03-02.jpg — Andy Li (Onthewings) — CC0 1.0 — https://commons.wikimedia.org/wiki/File:Croque_Madame_-_Milfey_Patisserie_2026-03-02.jpg
+- ph-croquetas-0: Croquetas-Jamón-Riofrío.jpg — Tamorlan — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Croquetas-Jamón-Riofrío.jpg
+- ph-cubano-2: Cubano sandwich.jpg — jeffreyw — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Cubano_sandwich.jpg
+- ph-draft-beer-0: Pinta Patagonia Amber Lager.jpg — Just a Man — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Pinta_Patagonia_Amber_Lager.jpg
+- ph-draft-hazy-0: Three Weavers Cloud City Hazy IPA.jpg — Mitsjol — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Three_Weavers_Cloud_City_Hazy_IPA.jpg
+- ph-draft-lager-0: Pint of Taddy Lager in Ye Olde Murenger House, High Street, Newport, August 2026 01.jpg — No Swan So Fine — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Pint_of_Taddy_Lager_in_Ye_Olde_Murenger_House,_High_Street,_Newport,_August_2026_01.jpg
+- ph-dragonfruit-bowl-0: Dragon fruit breakfast bowl (43564320735).jpg — Ella Olsson — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Dragon_fruit_breakfast_bowl_(43564320735).jpg
+- ph-earl-grey-0: Mug of Earl Grey tea, Cafe Express, York Way, London, England 02.jpg — Acabashi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mug_of_Earl_Grey_tea,_Cafe_Express,_York_Way,_London,_England_02.jpg
+- ph-egg-skillet-0: Spinach & Cheese Skillet Eggs.jpg — Sannidhishetty — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Spinach_&_Cheese_Skillet_Eggs.jpg
+- ph-egg-soldiers-0: Boiled Egg with Soldiers (5514568964).jpg — Yortw — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Boiled_Egg_with_Soldiers_(5514568964).jpg
+- ph-eggs-benedict-0: Egg Benedict with smoked salmon at Baker & Spice by Wagas (20250306102946).jpg — N509FZ — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Egg_Benedict_with_smoked_salmon_at_Baker_&_Spice_by_Wagas_(20250306102946).jpg
+- ph-eggs-benedict-1: Eggs-Benedict-With-Smoked-Salmon-2010.jpg — Kham Tran - www.khamtran.com — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Eggs-Benedict-With-Smoked-Salmon-2010.jpg
+- ph-eggs-toast-0: Fried eggs on sourdough - Black Mocha 2025-08-20.jpg — Andy Li (Onthewings) — CC0 1.0 — https://commons.wikimedia.org/wiki/File:Fried_eggs_on_sourdough_-_Black_Mocha_2025-08-20.jpg
+- ph-elderflower-spritz-0: Elderflower and Mint Spritz - Bella Italia 2025-07-11.jpg — Andy Li (Onthewings) — CC0 — https://commons.wikimedia.org/wiki/File:Elderflower_and_Mint_Spritz_-_Bella_Italia_2025-07-11.jpg
+- ph-espresso-martini-0: Espresso martini - November 2024 - Sarah Stierch.jpg — Missvain — CC0 — https://commons.wikimedia.org/wiki/File:Espresso_martini_-_November_2024_-_Sarah_Stierch.jpg
+- ph-falafel-wrap-0: Falafel & Hummus Wrap - Lavash 2024-08-19.jpg — Andy Li (Onthewings) — CC0 1.0 — https://commons.wikimedia.org/wiki/File:Falafel_&_Hummus_Wrap_-_Lavash_2024-08-19.jpg
+- ph-fish-burger-0: Fish burger, Broad Arrow Tavern.jpg — Chuq — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Fish_burger,_Broad_Arrow_Tavern.jpg
+- ph-fish-chips-0: Fish and chips plate with peas.jpg — Grendelkhan — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Fish_and_chips_plate_with_peas.jpg
+- ph-flat-white-1: Flat white coffee Highgate Cricket Club, Crouch End, London 01.jpg — Acabashi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Flat_white_coffee_Highgate_Cricket_Club,_Crouch_End,_London_01.jpg
+- ph-freak-shake-0: Freak shake - froozo, Pune - Maharashtra.jpg — Bhuppigraphy — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Freak_shake_-_froozo,_Pune_-_Maharashtra.jpg
+- ph-freak-shake-1: Red Velvet shake - Ice Cream Factory & Shahi Durbar, Mumbai - Maharashtra - 003.jpg — Bhuppigraphy — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Red_Velvet_shake_-_Ice_Cream_Factory_&_Shahi_Durbar,_Mumbai_-_Maharashtra_-_003.jpg
+- ph-freak-shake-cookie-0: Oreo milkshake - Creperie Doux Sourire 2025-05-03.jpg — Andy Li (Onthewings) — CC0 — https://commons.wikimedia.org/wiki/File:Oreo_milkshake_-_Creperie_Doux_Sourire_2025-05-03.jpg
+- ph-french-fries-0: French Fries on plate.JPG — Ceeseven — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:French_Fries_on_plate.JPG
+- ph-french-toast-0: French toast 001.jpg — Ocdp — CC0 1.0 — https://commons.wikimedia.org/wiki/File:French_toast_001.jpg
+- ph-fruitplate-0: Liat Portal for Foodie Disorder - Mixed fruit platter.jpg — HaJunkiyada — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Mixed_fruit_platter.jpg
+- ph-garlicbread-2: Garlic Bread Mozzarella - Oregano Pizzeria 2025-05-17.jpg — Andy Li — CC0 — https://commons.wikimedia.org/wiki/File:Garlic_Bread_Mozzarella_-_Oregano_Pizzeria_2025-05-17.jpg
+- ph-gin-cocktail-0: Gin Fizz (49870712302).jpg — Melvin Loi — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Gin_Fizz_(49870712302).jpg
+- ph-gin-cocktail-1: Gin fizz (52271973918).jpg — Melvin Loi — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Gin_fizz_(52271973918).jpg
+- ph-ginger-beer-0: Belvoir fruits farms organic Ginger Beer.jpg — Warinhari — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Belvoir_fruits_farms_organic_Ginger_Beer.jpg
+- ph-ginger-beer-1: Ginger beer.jpeg — Accedie — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Ginger_beer.jpeg
+- ph-gnocchi-pesto-0: Gnocchi al pesto 01.jpg — Postcrosser — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Gnocchi_al_pesto_01.jpg
+- ph-golden-milk-1: Turmeric Latte - T @ The Dials 2024-02-07.jpg — Andy Li (Onthewings) — CC0 — https://commons.wikimedia.org/wiki/File:Turmeric_Latte_-_T_@_The_Dials_2024-02-07.jpg
+- ph-golden-mocktail-0: Lychee-based Mocktail, The Calile Hotel, Brisbane, 2026.jpg — Chris Olszewski (Kgbo) — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Lychee-based_Mocktail,_The_Calile_Hotel,_Brisbane,_2026.jpg
+- ph-granita-kiwi-0: Kiwi Smoothie.jpg — rawpixel.com — CC0 — https://commons.wikimedia.org/wiki/File:Kiwi_Smoothie.jpg
+- ph-granola-bowl-0: Yogurt, fruit, granola bowl (34999358091).jpg — T.Tseng — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Yogurt,_fruit,_granola_bowl_(34999358091).jpg
+- ph-green-juice-0: Cucumber Juice in a glass, Aug 2024.jpg — Ralff Nestor Nacor — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Cucumber_Juice_in_a_glass,_Aug_2024.jpg
+- ph-green-smoothie-0: Green Smoothie.jpg — Annapowell — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Green_Smoothie.jpg
+- ph-greensalad-0: Green Salad - Flat Iron 2026-02-24.jpg — Andy Li — CC0 — https://commons.wikimedia.org/wiki/File:Green_Salad_-_Flat_Iron_2026-02-24.jpg
+- ph-grilled-corn-1: Elote asado.JPG — Techaluta — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Elote_asado.JPG
+- ph-grilledcheese-0: Grilled ham and cheese 014.JPG — Glenlarson — Public domain — https://commons.wikimedia.org/wiki/File:Grilled_ham_and_cheese_014.JPG
+- ph-guacamole-0: Guacamole with chips.jpg — Stuart Spivack — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Guacamole_with_chips.jpg
+- ph-homestyle-breakfast-2: Full breakfast with Breakfast sausage, Scrambled eggs, Grilled chicken fillet, Fried fish fillet, Hash brown, Roasted tomato and Baked beans.JPG — Ceeseven — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Full_breakfast_with_Breakfast_sausage,_Scrambled_eggs,_Grilled_chicken_fillet,_Fried_fish_fillet,_Hash_brown,_Roasted_tomato_and_Baked_beans.JPG
+- ph-hotchocolate-0: Cup of Hot Chocolate.jpg — MochaMilk — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Cup_of_Hot_Chocolate.jpg
+- ph-iced-mocha-0: Iced Mocha - Granny's Café 2024-08-21.jpg — Andy Li (Onthewings) — CC0 — https://commons.wikimedia.org/wiki/File:Iced_Mocha_-_Granny's_Café_2024-08-21.jpg
+- ph-iced-mocha-1: Iced mocha - ease 2025-08-29.jpg — Andy Li (Onthewings) — CC0 — https://commons.wikimedia.org/wiki/File:Iced_mocha_-_ease_2025-08-29.jpg
+- ph-iced-mocha-2: Iced White Mocha in a Glass Jug.jpg — Michael Scialdone — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Iced_White_Mocha_in_a_Glass_Jug.jpg
+- ph-iced-tea-peach-0: A peach ice tea.jpg — Geoffreyrabbit — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:A_peach_ice_tea.jpg
+- ph-jamu-0: Sinom Kunyit.jpg — Indonesiagood — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Sinom_Kunyit.jpg
+- ph-jasmine-tea-pot-0: Dilmah Green Tea Jasmine Petals MJF Group tea cup water.JPG — Wathriotu — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Dilmah_Green_Tea_Jasmine_Petals_MJF_Group_tea_cup_water.JPG
+- ph-juices-1: A glass of orange juice (2014-12-23).JPG — Lombroso — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:A_glass_of_orange_juice_(2014-12-23).JPG
+- ph-kids-meal-0: Papas fritas caseras y nuggets de pollo en platos con papel madera.jpg — Horacio Cambeiro (Tubby3) — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Papas_fritas_caseras_y_nuggets_de_pollo_en_platos_con_papel_madera.jpg
+- ph-kombucha-1: Kombucha tea .jpg — Elanef — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Kombucha_tea_.jpg
+- ph-lasagna-0: Beef Lasagna - The Mad Hatter.jpg — Andy Li — CC0 — https://commons.wikimedia.org/wiki/File:Beef_Lasagna_-_The_Mad_Hatter.jpg
+- ph-latte-0: 2023-09-27 Latte Macchiato.jpg — Maksym Kozlenko — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023-09-27_Latte_Macchiato.jpg
+- ph-lime-squash-0: Koh Mak, Thailand, Lime juice with ice, Lemonade, Limeade.jpg — Vyacheslav Argenberg — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Koh_Mak,_Thailand,_Lime_juice_with_ice,_Lemonade,_Limeade.jpg
+- ph-long-black-1: Long Black Coffee.jpg — 책읽는달팽 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Long_Black_Coffee.jpg
+- ph-maccheese-0: Macaroni and cheese (3).jpg — @joefoodie — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Macaroni_and_cheese_(3).jpg
+- ph-macchiato-1: Caffè Espresso Macchiato Schiumato.jpg — Marcingietorigie — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Caffè_Espresso_Macchiato_Schiumato.jpg
+- ph-manhattan-1: Manhattan cocktail with ice.jpg — John Joh (star5112) — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Manhattan_cocktail_with_ice.jpg
+- ph-margarita-0: Margarita de limón, Mazatlán, 23 de noviembre de 2022.jpg — El Nuevo Doge — CC0 — https://commons.wikimedia.org/wiki/File:Margarita_de_limón,_Mazatlán,_23_de_noviembre_de_2022.jpg
+- ph-mashed-potato-0: Mashed potatoes 27.jpg — RamaGaspar — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mashed_potatoes_27.jpg
+- ph-matcha-0: Matcha Latte - 17 GRAMS 2024-02-05.jpg — Andy Li — CC0 — https://commons.wikimedia.org/wiki/File:Matcha_Latte_-_17_GRAMS_2024-02-05.jpg
+- ph-matcha-boba-1: Matcha bubble tea (7660765558).jpg — cyclonebill — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Matcha_bubble_tea_(7660765558).jpg
+- ph-meatballs-0: Spaghetti and meatballs 1.jpg — jeffreyw — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Spaghetti_and_meatballs_1.jpg
+- ph-mexican-salad-0: Taco salad (21881249691).jpg — milo-photo — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Taco_salad_(21881249691).jpg
+- ph-milk-cookie-0: Chocolate chip cookies and milk.jpg — Mw570 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Chocolate_chip_cookies_and_milk.jpg
+- ph-milkshake-1: Strawberry milk shake (cropped).jpg — Renee Comet — Public domain (NCI) — https://commons.wikimedia.org/wiki/File:Strawberry_milk_shake_(cropped).jpg
+- ph-mimosa-2: Mimosa at Noyo Harbor Inn - August 2022 - Sarah Stierch 02.jpg — Sarah Stierch — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Mimosa_at_Noyo_Harbor_Inn_-_August_2022_-_Sarah_Stierch_02.jpg
+- ph-mini-pie-0: Meat pie from Milang Bakery, South Australia.jpg — Philip Mallis — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Meat_pie_from_Milang_Bakery,_South_Australia.jpg
+- ph-mint-tea-1: Mint Tea at Moroccan Soup Bar.jpg — Alpha — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Mint_Tea_at_Moroccan_Soup_Bar.jpg
+- ph-mocha-0: Mocha - LOAM 2023-08-22.jpg — Andy Li (Onthewings) — CC0 — https://commons.wikimedia.org/wiki/File:Mocha_-_LOAM_2023-08-22.jpg
+- ph-muffin-0: 2019-11-25 08 15 34 A plate full of homemade blueberry muffins in the Dulles section of Sterling, Loudoun County, Virginia.jpg — Famartin — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2019-11-25_08_15_34_A_plate_full_of_homemade_blueberry_muffins_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg
+- ph-n-gambas-2: Gambas con ajillo, La Mata, La Palma.jpg — Gerda Arendt — CC0 — https://commons.wikimedia.org/wiki/File:Gambas_con_ajillo,_La_Mata,_La_Palma.jpg
+- ph-n-spareribs-0: Spareribs bbq.jpg — M.Minderhoud — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Spareribs_bbq.jpg
+- ph-negroni-0: Negroni on the Rocks.jpg — Will Shenton — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Negroni_on_the_Rocks.jpg
+- ph-olives-0: Olives (marinated) - Massachusetts.jpg — Daderot — CC0 — https://commons.wikimedia.org/wiki/File:Olives_(marinated)_-_Massachusetts.jpg
+- ph-omelette-spinach-0: Egg and spinach breakfast omelet.jpg — Kurt Kaiser — CC0 — https://commons.wikimedia.org/wiki/File:Egg_and_spinach_breakfast_omelet.jpg
+- ph-orange-juice-2: Glass of Fresh Orange Juice.jpg — Rebeloasisx — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Glass_of_Fresh_Orange_Juice.jpg
+- ph-orange-spritz-0: Aperol Spritz 2014a.jpg — Geolina163 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Aperol_Spritz_2014a.jpg
+- ph-overnight-oats-1: Protein overnight oats.jpg — Nervy8924 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Protein_overnight_oats.jpg
+- ph-p-cappuccino-0: Latte art on cappuccino (Unsplash).jpg — Drew Coffman — CC0 — https://commons.wikimedia.org/wiki/File:Latte_art_on_cappuccino_(Unsplash).jpg
+- ph-p-cocopinacolada-2: Pina Colada at Aruba.jpg — DDJJ — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Pina_Colada_at_Aruba.jpg
+- ph-p-espresso-0: CremaWithSwirls.jpg — HSwaff — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:CremaWithSwirls.jpg
+- ph-p-frozenthaitea-0: Thai iced milk tea.jpg — Vee Satayamas — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Thai_iced_milk_tea.jpg
+- ph-p-maitai-1: Mai Tai (16304400706).jpg — Johnny Silvercloud — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Mai_Tai_(16304400706).jpg
+- ph-p-naranjada-0: Home orangeade lt.jpg — Bearas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Home_orangeade_lt.jpg
+- ph-p-pinacolada-1: Pina Colada with garnish.JPG — Cocktailmarler — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Pina_Colada_with_garnish.JPG
+- ph-p-pinklemonade-0: Pink Lemonade.jpg — AustinNeil — CC0 — https://commons.wikimedia.org/wiki/File:Pink_Lemonade.jpg
+- ph-p-redwineglass-0: Glass of red wine.jpg — Photos Public Domain — Public domain — https://commons.wikimedia.org/wiki/File:Glass_of_red_wine.jpg
+- ph-p-rosewineglass-1: Glass of rosé wine Margate Kent England.jpg — Acabashi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Glass_of_rosé_wine_Margate_Kent_England.jpg
+- ph-p-sangria-0: Spanish sangria.jpg — AxlsPacific — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Spanish_sangria.jpg
+- ph-p-sodas-0: Glass cola.jpg — pic_p_ter — Public domain — https://commons.wikimedia.org/wiki/File:Glass_cola.jpg
+- ph-p-sparklingglass-0: Sparkling wine - Bubbles + Brunch 2018 - Sarah Stierch 07.jpg — Sarah Stierch (Missvain) — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Sparkling_wine_-_Bubbles_+_Brunch_2018_-_Sarah_Stierch_07.jpg
+- ph-p-tequilasunrise-0: Tequila Sunrise 2013.JPG — stavros1 — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Tequila_Sunrise_2013.JPG
+- ph-p-whitewineglass-0: A glass of white wine.jpg — BogTar201213 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:A_glass_of_white_wine.jpg
+- ph-pancakes-berries-0: Pancakes with strawberries and cream.jpg — Ashish (ashish100) — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Pancakes_with_strawberries_and_cream.jpg
+- ph-paninichicken-0: Chicken Panini with Peperonata and Basil.jpg — Lets.Custodio — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Chicken_Panini_with_Peperonata_and_Basil.jpg
+- ph-peri-chicken-1: Chicken Piripiri,26 July 2015 (4).JPG — Kolforn — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Chicken_Piripiri,26_July_2015_(4).JPG
+- ph-philly-cheesesteak-0: Philly cheesesteak with french fries.jpg — ZhengZhou — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Philly_cheesesteak_with_french_fries.jpg
+- ph-piccolo-0: Piccolo at I Will Kill Again, Hackney, London.jpg — Bex Walton — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Piccolo_at_I_Will_Kill_Again,_Hackney,_London.jpg
+- ph-pineapple-juice-0: A glass of pineapple juice.jpg — Uthman salma — CC0 — https://commons.wikimedia.org/wiki/File:A_glass_of_pineapple_juice.jpg
+- ph-pizza-burrata-0: Pizza burrata.jpg — User:إيان — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Pizza_burrata.jpg
+- ph-pizza-lamb-1: Spring lamb pizza (2549161385).jpg — stu_spivack — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Spring_lamb_pizza_(2549161385).jpg
+- ph-pizza-meatball-0: Meatball pizza.jpg — Kim (thegirlsny) — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Meatball_pizza.jpg
+- ph-pizza-mortadella-0: Budapest, MANU+ pizzéria, Mortadella pizza.jpg — Christo — CC0 — https://commons.wikimedia.org/wiki/File:Budapest,_MANU+_pizzéria,_Mortadella_pizza.jpg
+- ph-pizza-nduja-0: Kotipizza Nduja.jpg — JIP — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Kotipizza_Nduja.jpg
+- ph-pizza-pumpkin-0: Pizza with pumpkin and cheese.jpg — Lauren Stephan — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Pizza_with_pumpkin_and_cheese.jpg
+- ph-poke-bowl-0: Salmon Poke Bowl (S) with Spicy mayo sauce - Kitokito.jpg — Andy Li (Onthewings) — CC0 1.0 — https://commons.wikimedia.org/wiki/File:Salmon_Poke_Bowl_(S)_with_Spicy_mayo_sauce_-_Kitokito.jpg
+- ph-potato-wedges-0: Potato Wedges and Sweet Chili Sauce (7 of 9) (8616887148).jpg — ImpromptuKitchen — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Potato_Wedges_and_Sweet_Chili_Sauce_(7_of_9)_(8616887148).jpg
+- ph-pz-4cheese-2: Four cheese pizza.jpg — Shreya13jain — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Four_cheese_pizza.jpg
+- ph-pz-capricciosa-0: Pizza capricciosa.jpg — Phil Whitehouse — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Pizza_capricciosa.jpg
+- ph-pz-chicken-1: Chicken Pizza made in Uganda.jpg — James Moore200 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Chicken_Pizza_made_in_Uganda.jpg
+- ph-pz-hawaii-0: Hawaiian pizza 2023.jpg — Roderick Suñaz Sumalinog — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hawaiian_pizza_2023.jpg
+- ph-pz-margherita-0: Margherita Originale.JPG — Mario56 — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Margherita_Originale.JPG
+- ph-pz-meat-2: Sammy's Pizza Falher Alberta Meat Lovers Pizza (10354092396).jpg — Elsie Hui — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Sammy's_Pizza_Falher_Alberta_Meat_Lovers_Pizza_(10354092396).jpg
+- ph-pz-mushroom-1: Mushroom and artichoke hearts pizza, with cheese and tomato paste - Massachusetts.jpg — Daderot — CC0 — https://commons.wikimedia.org/wiki/File:Mushroom_and_artichoke_hearts_pizza,_with_cheese_and_tomato_paste_-_Massachusetts.jpg
+- ph-pz-napoli-0: Napoli - Pizzaface 2026-03-03.jpg — Andy Li — CC0 — https://commons.wikimedia.org/wiki/File:Napoli_-_Pizzaface_2026-03-03.jpg
+- ph-pz-pepperoni-2: Pepperoni pizza (9519127849).jpg — stu_spivack — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Pepperoni_pizza_(9519127849).jpg
+- ph-pz-seafood-0: Pizza frutti di mare (4304747624).jpg — Rool Paap — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Pizza_frutti_di_mare_(4304747624).jpg
+- ph-pz-veg-1: Vegetarian-pizza.jpg — MartinThoma — CC0 — https://commons.wikimedia.org/wiki/File:Vegetarian-pizza.jpg
+- ph-salmoncroissant-1: Open sandwich with salmon - Mange Tout.jpg — Andy Li — CC0 — https://commons.wikimedia.org/wiki/File:Open_sandwich_with_salmon_-_Mange_Tout.jpg
+- ph-san-miguel-light-2: Cerveza San Miguel - Erik Cleves Kristensen.jpg — Erik Cleves Kristensen — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Cerveza_San_Miguel_-_Erik_Cleves_Kristensen.jpg
+- ph-seabassfillet-0: Pan seared sea bass at the White Hart Inn, Moreton, Essex, England.jpg — Acabashi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Pan_seared_sea_bass_at_the_White_Hart_Inn,_Moreton,_Essex,_England.jpg
+- ph-sencha-tea-0: 2017 Kagoshima sencha - second infusion.jpg — Difference engine — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2017_Kagoshima_sencha_-_second_infusion.jpg
+- ph-shakshuka-1: Shakshuka (28310896066).jpg — Luca Nebuloni from Milan, Italy — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Shakshuka_(28310896066).jpg
+- ph-smash-burger-1: Sriracha Double Smash Burger.jpg — JIP — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Sriracha_Double_Smash_Burger.jpg
+- ph-smoothie-mango-0: Mango Smoothie.JPG — Miansari66 — CC0 — https://commons.wikimedia.org/wiki/File:Mango_Smoothie.JPG
+- ph-sodawater-1: Lime tonic water.jpg — Corn cheese — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Lime_tonic_water.jpg
+- ph-steak-frites-0: Steak frites at The Bar at MacArthur Place in Sonoma - Sarah Stierch.jpg — Sarah Stierch — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Steak_frites_at_The_Bar_at_MacArthur_Place_in_Sonoma_-_Sarah_Stierch.jpg
+- ph-strawberry-mojito-0: Strawberry Mojito (Unsplash).jpg — Neha Deshmukh — CC0 — https://commons.wikimedia.org/wiki/File:Strawberry_Mojito_(Unsplash).jpg
+- ph-syrniki-0: Syrniki6.jpg — Tatyana Morozyuk, color processing by Off-shell — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Syrniki6.jpg
+- ph-tea-cup-0: English breakfast tea, Marrickville, Sydney.jpg — Ashishlohorung — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:English_breakfast_tea,_Marrickville,_Sydney.jpg
+- ph-toastjam-1: A French Toast with Fruit jam and butter.jpg — Peachyeung316 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:A_French_Toast_with_Fruit_jam_and_butter.jpg
+- ph-veg-lasagna-0: Vegetarian-lasagna .jpg — FloGalsen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Vegetarian-lasagna_.jpg
+- ph-veggie-burger-2: Veggie Burger (24835249468).jpg — Zimt Zauberstab — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Veggie_Burger_(24835249468).jpg
+- ph-watermelon-cocktail-0: Watermelon Bellini (14888830560).jpg — Personal Creations (Flickr) — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Watermelon_Bellini_(14888830560).jpg
+- ph-watermelon-cocktail-1: Cocktail of passion fruit juice and watermelon juice in a glass.jpg — B722N — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Cocktail_of_passion_fruit_juice_and_watermelon_juice_in_a_glass.jpg
+- ph-watermelon-margarita-0: Watermelon Margarita or Mojito (14888830500).jpg — Personal Creations (Flickr) — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Watermelon_Margarita_or_Mojito_(14888830500).jpg
+- ph-whiskey-sour-1: Whisky Sour.jpg — Martin Asche — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Whisky_Sour.jpg
