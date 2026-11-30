@@ -1,0 +1,68 @@
+# Photo credits
+
+Photos of Po Thai dishes (pt-*) come from the restaurant's own public website (pothai.com.mx) and are shown in this unofficial prototype for the restaurant itself; they will be replaced or confirmed by the owner. Other photos: free-licence illustrations from Wikimedia Commons / Unsplash:
+
+- ph-ml-krapao: NM Studio Mae Lek demo (Unsplash licence)
+- ph-p-beefbroccoli-0: Beef and broccoli stir fry.jpg — Joy (joyosity) — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Beef_and_broccoli_stir_fry.jpg
+- ph-p-bluemargarita-0: Blue Margarita (2414753513).jpg — Mack Male — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Blue_Margarita_(2414753513).jpg
+- ph-p-cafemexicano-0: Café de olla .jpg — ProtoplasmaKid — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Café_de_olla_.jpg
+- ph-p-cappuccino-0: Latte art on cappuccino (Unsplash).jpg — Drew Coffman — CC0 — https://commons.wikimedia.org/wiki/File:Latte_art_on_cappuccino_(Unsplash).jpg
+- ph-p-clamato-0: Bloody Caesar.jpg — A Minty Penguin — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Bloody_Caesar.jpg
+- ph-p-cocopinacolada-2: Pina Colada at Aruba.jpg — DDJJ — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Pina_Colada_at_Aruba.jpg
+- ph-p-corona-0: Corona Extra bottle.jpg — Kimjon12 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Corona_Extra_bottle.jpg
+- ph-p-doubleespresso-0: Doppio.jpg — Osman Bas — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Doppio.jpg
+- ph-p-espresso-0: CremaWithSwirls.jpg — HSwaff — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:CremaWithSwirls.jpg
+- ph-p-friedricesoy-0: Khao Pad (Rosa's Fried Rice) with Chicken - Rosa's Thai 2025-07-22.jpg — Andy Li (Onthewings) — CC0 1.0 — https://commons.wikimedia.org/wiki/File:Khao_Pad_(Rosa's_Fried_Rice)_with_Chicken_-_Rosa's_Thai_2025-07-22.jpg
+- ph-p-frozenthaitea-2: Cha yen.JPG — Takeaway — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Cha_yen.JPG
+- ph-p-ginmule-0: Moscow Mule at Rye, San Francisco.jpg — Will Shenton — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Moscow_Mule_at_Rye,_San_Francisco.jpg
+- ph-p-guaytiew-0: Kuai tiao nuea pueai.jpg — lazy fri13th — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Kuai_tiao_nuea_pueai.jpg
+- ph-p-honeylemonade-0: Lemonade 2.jpg — Shisma — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Lemonade_2.jpg
+- ph-p-honeylemonade-1: Lemonade - 27682817724.jpg — HarshLight — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Lemonade_-_27682817724.jpg
+- ph-p-hotteapot-0: Asian styled teapot and cups.jpg — Gisela Francisco — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Asian_styled_teapot_and_cups.jpg
+- ph-p-laab-0: Larb Nua (5329148295).jpg — Ryan Snyder — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Larb_Nua_(5329148295).jpg
+- ph-p-maitai-1: Mai Tai (16304400706).jpg — Johnny Silvercloud — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Mai_Tai_(16304400706).jpg
+- ph-p-mangomojito-0: Mango Mojito – La Casa Restaurant – September 2023 - Sarah Stierch.jpg — Sarah Stierch (Missvain) — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Mango_Mojito_–_La_Casa_Restaurant_–_September_2023_-_Sarah_Stierch.jpg
+- ph-p-michelada-0: Michelada Cocktail.jpg — Will Shenton — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Michelada_Cocktail.jpg
+- ph-p-michelada-1: Michelada at Mitote Food Park - April 2023 - Sarah Stierch.jpg — Sarah Stierch — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Michelada_at_Mitote_Food_Park_-_April_2023_-_Sarah_Stierch.jpg
+- ph-p-modelo-0: Cerveza modelo especial.jpg — Kjetil2006 — CC BY-SA 3.0 / GFDL — https://commons.wikimedia.org/wiki/File:Cerveza_modelo_especial.jpg
+- ph-p-naranjada-0: Home orangeade lt.jpg — Bearas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Home_orangeade_lt.jpg
+- ph-p-negramodelo-0: Cerveza negra modelo.jpg — Kjetil2006 — CC BY-SA 3.0 / GFDL — https://commons.wikimedia.org/wiki/File:Cerveza_negra_modelo.jpg
+- ph-p-padkheemao-0: Guaytiew Pad Kee Mao (Drunken Noodles) with Veg & Tofu - Rosa's Thai 2025-07-22.jpg — Andy Li (Onthewings) — CC0 1.0 — https://commons.wikimedia.org/wiki/File:Guaytiew_Pad_Kee_Mao_(Drunken_Noodles)_with_Veg_&_Tofu_-_Rosa's_Thai_2025-07-22.jpg
+- ph-p-pinacolada-1: Pina Colada with garnish.JPG — Cocktailmarler — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Pina_Colada_with_garnish.JPG
+- ph-p-pinklemonade-0: Pink Lemonade.jpg — AustinNeil — CC0 — https://commons.wikimedia.org/wiki/File:Pink_Lemonade.jpg
+- ph-p-redwineglass-0: Glass of red wine.jpg — Photos Public Domain — Public domain — https://commons.wikimedia.org/wiki/File:Glass_of_red_wine.jpg
+- ph-p-rosewineglass-1: Glass of rosé wine Margate Kent England.jpg — Acabashi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Glass_of_rosé_wine_Margate_Kent_England.jpg
+- ph-p-sake-0: Tokkuri sake2.JPG — Kentin — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Tokkuri_sake2.JPG
+- ph-p-sodas-0: Glass cola.jpg — pic_p_ter — Public domain — https://commons.wikimedia.org/wiki/File:Glass_cola.jpg
+- ph-p-sparklingglass-0: Sparkling wine - Bubbles + Brunch 2018 - Sarah Stierch 07.jpg — Sarah Stierch (Missvain) — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Sparkling_wine_-_Bubbles_+_Brunch_2018_-_Sarah_Stierch_07.jpg
+- ph-p-tequilasunrise-0: Tequila Sunrise 2013.JPG — stavros1 — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Tequila_Sunrise_2013.JPG
+- ph-p-thaicoffee-0: Oliang โอเลี้ยง oleang olieng Thai iced coffee at Ayutthaya.jpg — Chainwit. — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Oliang_โอเลี้ยง_oleang_olieng_Thai_iced_coffee_at_Ayutthaya.jpg
+- ph-p-thaigreenteacoconut-0: Cha Kiew (Green Ice Tea) - Thai Street Food, Worthing 2026-08-21.jpg — Andy Li (Onthewings) — CC0 1.0 — https://commons.wikimedia.org/wiki/File:Cha_Kiew_(Green_Ice_Tea)_-_Thai_Street_Food,_Worthing_2026-08-21.jpg
+- ph-p-thaiicedredtea-1: Thai Red Ice Milk Tea - Siam Siam 2024-07-31.jpg — Andy Li (Onthewings) — CC0 1.0 — https://commons.wikimedia.org/wiki/File:Thai_Red_Ice_Milk_Tea_-_Siam_Siam_2024-07-31.jpg
+- ph-p-toposhico-0: Topo Chico (35489597822).jpg — Samat K Jain — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Topo_Chico_(35489597822).jpg
+- ph-p-victoria-0: Cerveza victoria.jpg — Kjetil2006 — CC BY-SA 3.0 / GFDL — https://commons.wikimedia.org/wiki/File:Cerveza_victoria.jpg
+- ph-p-whitewineglass-0: A glass of white wine.jpg — BogTar201213 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:A_glass_of_white_wine.jpg
+- ph-p-yellowcurry-1: Thaiyellowcurry.jpg — yoppy — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Thaiyellowcurry.jpg
+- ph-pt-1712301144: pothai.com.mx (restaurant's own photo)
+- ph-pt-1714973247: pothai.com.mx (restaurant's own photo)
+- ph-pt-1714973313: pothai.com.mx (restaurant's own photo)
+- ph-pt-1714973397: pothai.com.mx (restaurant's own photo)
+- ph-pt-1714973467: pothai.com.mx (restaurant's own photo)
+- ph-pt-1714973539: pothai.com.mx (restaurant's own photo)
+- ph-pt-1714973603: pothai.com.mx (restaurant's own photo)
+- ph-pt-1714973743: pothai.com.mx (restaurant's own photo)
+- ph-pt-1714973754: pothai.com.mx (restaurant's own photo)
+- ph-pt-1714973810: pothai.com.mx (restaurant's own photo)
+- ph-pt-1714973886: pothai.com.mx (restaurant's own photo)
+- ph-pt-1714973902: pothai.com.mx (restaurant's own photo)
+- ph-pt-1714974007: pothai.com.mx (restaurant's own photo)
+- ph-pt-1714974036: pothai.com.mx (restaurant's own photo)
+- ph-pt-1714974171: pothai.com.mx (restaurant's own photo)
+- ph-pt-1714974227: pothai.com.mx (restaurant's own photo)
+- ph-pt-1714974286: pothai.com.mx (restaurant's own photo)
+- ph-pt-1714974356: pothai.com.mx (restaurant's own photo)
+- ph-pt-1714974394: pothai.com.mx (restaurant's own photo)
+- ph-pt-1714974402: pothai.com.mx (restaurant's own photo)
+- ph-pt-1714975342: pothai.com.mx (restaurant's own photo)
+- ph-sodawater-1: Lime tonic water.jpg — Corn cheese — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Lime_tonic_water.jpg
+- ph-thaibeer-0: Singha Beer-Bophut.jpg — Dan arndt — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Singha_Beer-Bophut.jpg
