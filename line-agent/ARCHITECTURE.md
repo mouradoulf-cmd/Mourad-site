@@ -65,3 +65,10 @@ line-agent/
 ```
 
 Principes : (1) `engine/` est pur : `reply(contexte) -> résultat`, testable sans réseau. (2) `channels/` traduit un canal (LINE, console, demain Facebook/WhatsApp) en `IncomingMessage`. (3) `services/conversation.py` est le seul endroit qui relie les deux et écrit en base.
+
+## Ajouts de la v2 (audit du 2026-11-30)
+- `app/logging_setup.py` — journaux JSON structurés dans logs/app.log (sans texte de client).
+- `app/services/queue.py` — file d'attente durable (table inbox) : anti-doublon, ordre par client, reprise après crash, repli reply→push.
+- `app/services/reservations.py` — messages au client (rappel la veille, confirmation, annulation par le patron).
+- `app/services/scheduler.py` — rapport du soir avec rattrapage, rappels, purge PDPA (table job_log, jamais de doublon).
+- `tests/test_sched.py`, `tests/test_line.py` (file d'attente + webhook), `AUDIT.md`, `GUIDE-VENTE.md`.

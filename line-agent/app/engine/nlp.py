@@ -33,6 +33,7 @@ def _num(token: str) -> int | None:
 def normalize(text: str) -> str:
     """Minuscules, chiffres thaïs → arabes, espaces simplifiés, sans caractères invisibles."""
     text = unicodedata.normalize("NFKC", text or "")
+    text = text.replace("\u0e4d\u0e32", "\u0e33")     # NFKC éclate « ำ » en « ํา » : on le recompose (นำ, ทำ, สำ, ยำ…)
     text = text.translate(_THAI_DIGITS).translate(_ZERO_WIDTH).lower()
     return re.sub(r"\s+", " ", text).strip()
 
@@ -52,8 +53,10 @@ def has(text: str, *terms: str) -> bool:
         if THAI_RE.search(term):
             if term in text:
                 return True
-        elif re.search(r"(?<![a-z0-9])" + re.escape(term) + r"(?![a-z0-9])", text):
-            return True
+        else:
+            suffix = r"[a-z]{0,4}" if len(term) >= 4 and " " not in term else ""
+            if re.search(r"(?<![a-z0-9])" + re.escape(term) + suffix + r"(?![a-z0-9])", text):
+                return True
     return False
 
 
@@ -69,16 +72,31 @@ INTENT_TERMS: dict[str, tuple[str, ...]] = {
                 "location", "address", "where are you", "where is", "map", "direction", "directions",
                 "how to get", "find you"),
     "phone": ("เบอร์", "โทร", "ติดต่อ", "phone", "telephone", "call you", "contact"),
-    "menu": ("เมนู", "รายการอาหาร", "มีอะไรบ้าง", "ขายอะไร", "แนะนำ", "เครื่องดื่ม", "menu", "what do you have",
-             "what do you serve", "recommend", "recommendation", "drinks", "dishes", "specials"),
+    "menu": ("เมนู", "รายการอาหาร", "มีอะไรบ้าง", "ขายอะไร", "เครื่องดื่ม", "menu", "what do you have",
+             "what do you serve", "drinks", "dishes", "specials"),
+    "recommend": ("แนะนำ", "ขายดี", "ยอดนิยม", "recommend", "best seller", "bestseller", "popular", "signature",
+                  "what's good", "whats good", "must try", "must-try", "favourite", "favorite"),
+    "cheapest": ("ถูกที่สุด", "ถูกสุด", "ราคาถูก", "ประหยัด", "cheapest", "least expensive", "budget", "inexpensive"),
+    "cancel": ("ยกเลิกการจอง", "ยกเลิกจอง", "เลิกจอง", "ไม่จองแล้ว", "cancel my booking", "cancel my reservation",
+               "cancel booking", "cancel reservation", "cancel the booking", "cancel the reservation",
+               "cancel our booking", "cancel our reservation", "cancel table"),
+    "change_booking": ("เปลี่ยนการจอง", "แก้ไขการจอง", "เลื่อนการจอง", "เปลี่ยนวันจอง", "เปลี่ยนเวลาจอง",
+                       "change my booking", "change my reservation", "change booking", "reschedule",
+                       "modify my booking", "modify my reservation", "move my booking"),
     "price": ("ราคา", "เท่าไหร่", "เท่าไร", "กี่บาท", "price", "prices", "how much", "cost", "ราคาเท่า"),
     "reservation": ("จองโต๊ะ", "จอง", "สำรองที่นั่ง", "สำรองโต๊ะ", "ว่างไหม", "โต๊ะว่าง", "book", "booking",
                     "reserve", "reservation", "table for", "a table", "available tonight"),
     "promo": ("โปรโมชั่น", "โปรโมชัน", "โปร", "ส่วนลด", "คูปอง", "promotion", "promotions", "promo", "discount",
               "coupon", "deal", "deals"),
     "human": ("พนักงาน", "เจ้าของร้าน", "เจ้าของ", "คุยกับคน", "ขอคุยกับ", "ผู้จัดการ", "ร้องเรียน", "staff",
-              "human", "manager", "talk to someone", "speak to", "speak with", "owner", "complaint", "complain"),
+              "human", "manager", "talk to someone", "talk to a person", "talk to a human", "talk to a real", "real person",
+              "live agent", "เจ้าหน้าที่", "คนจริง", "speak to a person", "a person", "speak to", "speak with", "owner", "complaint", "complain"),
 }
+ACK_WORDS = {"ok", "okay", "k", "kk", "okey", "oki", "alright", "fine", "great", "cool", "nice", "good", "perfect",
+             "got it", "noted", "sure", "yes", "yep", "no problem", "np", "ได้", "ได้ค่ะ", "ได้ครับ", "ได้เลย", "ได้เลยค่ะ",
+             "ได้เลยครับ", "โอเค", "โอเคค่ะ", "โอเคครับ", "รับทราบ", "เข้าใจแล้ว", "เข้าใจค่ะ", "เข้าใจครับ", "ค่ะ",
+             "ครับ", "คะ", "จ้า", "จ้ะ", "จ้ะ", "เยี่ยม", "ดี", "ดีค่ะ", "ดีครับ", "สุดยอด", "เจ๋ง", "ok ok", "okok",
+             "ครับผม", "ค่า", "คับ", "ค้าบ", "ค่ะๆ", "ครับๆ"}
 STOP_TERMS = ("stop", "unsubscribe", "opt out", "optout", "เลิกรับ", "ไม่รับโปร", "ยกเลิกรับ", "หยุดส่ง")
 OPTIN_TERMS = ("รับโปร", "รับโปรโมชั่น", "subscribe", "opt in", "optin")
 YES_TERMS = ("ยืนยัน", "ตกลง", "โอเค", "ok", "okay", "yes", "yep", "yeah", "confirm", "sure", "ใช่", "ถูกต้อง",
@@ -89,6 +107,14 @@ NO_TERMS = ("ยกเลิก", "ไม่เอา", "ไม่ใช่", "c
 def intents_in(text: str) -> list[str]:
     """Liste des intentions détectées (dans l'ordre de INTENT_TERMS)."""
     return [name for name, terms in INTENT_TERMS.items() if has(text, *terms)]
+
+
+def is_ack(text: str) -> bool:
+    """Simple accusé de réception : « ok », « ได้ค่ะ », « 555 », 👍, emoji seul. (À tester APRÈS les flux en cours.)"""
+    core = re.sub(r"[^\wก-๙]+", " ", text, flags=re.UNICODE).strip()
+    if not core:
+        return bool(text.strip())            # uniquement emoji/ponctuation
+    return core in ACK_WORDS or bool(re.fullmatch(r"5{3,}\+?|555+|ฮ่า+|ahaha+|haha+|lol", core))
 
 
 def is_stop(text: str) -> bool:

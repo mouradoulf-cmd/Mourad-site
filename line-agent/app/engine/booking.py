@@ -52,6 +52,12 @@ def extract_slots(ctx: Context, n: str, expect: str | None, known: dict[str, Any
     nm = nlp.parse_name(n, ctx.text)
     if nm:
         out["name"] = nm
+    if "time" not in out:                                     # « tonight at 6 », « เวลา 7 » : heure nue après at/เวลา/ตอน
+        m = re.search(r"(?:\bat|@|เวลา|ตอน)\s*(\d{1,2})(?![\d:/.]|\s*(?:people|pax|คน|ท่าน))", n)
+        if m:
+            tt = _pick_hour(ctx, out.get("date") or known.get("date"), int(m.group(1)))
+            if tt:
+                out["time"] = tt
     if expect == "time" and "time" not in out:
         m = re.fullmatch(r"\s*(\d{1,2})\s*(?:น\.?|o'clock)?\s*", n)
         if m:
@@ -95,6 +101,41 @@ def prompt_for(ctx: Context, flow: dict[str, Any], lang: str) -> str:
     return ""
 
 
+def _minutes(hhmm: str) -> int:
+    h, m = hhmm.split(":")
+    return int(h) * 60 + int(m)
+
+
+def seats_booked(ctx: Context, d: date, hhmm: str) -> int:
+    """Couverts déjà réservés autour de ce créneau (fenêtre de 90 min, réservations non annulées)."""
+    total, target = 0, _minutes(hhmm)
+    for r in ctx.bookings:
+        if r.get("rdate") == d.isoformat() and r.get("status") != "cancelled":
+            if abs(_minutes(r["rtime"]) - target) < 90:
+                total += int(r.get("party_size", 0))
+    return total
+
+
+def _fits(ctx: Context, d: date, hhmm: str, party: int) -> bool:
+    cap = ctx.business.capacity
+    return cap <= 0 or seats_booked(ctx, d, hhmm) + party <= cap
+
+
+def _alternatives(ctx: Context, d: date, party: int, around: str, limit: int = 3) -> list[str]:
+    """Créneaux (pas de 30 min, dans les horaires, pas dans le passé) où le groupe tient, les plus proches d'abord."""
+    center = _minutes(around)
+    cands = []
+    for step in range(0, 24 * 2):
+        hhmm = f"{step // 2:02d}:{(step % 2) * 30:02d}"
+        if hhmm == around or not K.time_in_hours(ctx.business, d, hhmm):
+            continue
+        if d == ctx.now.date() and _minutes(hhmm) <= ctx.now.hour * 60 + ctx.now.minute:
+            continue
+        if _fits(ctx, d, hhmm, party):
+            cands.append((abs(_minutes(hhmm) - center), hhmm))
+    return sorted(h for _, h in sorted(cands)[:limit])
+
+
 def _validate(ctx: Context, flow: dict[str, Any], lang: str) -> str | None:
     """Vérifie date/heure (passé, jour fermé, hors horaires). Retire le slot fautif et renvoie le message."""
     s, b, now = flow["slots"], ctx.business, ctx.now
@@ -121,6 +162,13 @@ def _validate(ctx: Context, flow: dict[str, Any], lang: str) -> str | None:
             c = w[1].strftime("%H:%M") if w else "-"
             bad = s.pop("time", None)
             return t("book_outside_hours", lang, b, time=bad, date=K.fmt_date(d, lang), open=o, close=c)
+    if {"date", "time", "party"} <= s.keys():
+        d = date.fromisoformat(s["date"])
+        if not _fits(ctx, d, s["time"], int(s["party"])):
+            alts = _alternatives(ctx, d, int(s["party"]), s["time"])
+            bad = s.pop("time")
+            tail = (t("book_alt", lang, b, times=", ".join(alts)) if alts else t("book_alt_none", lang, b))
+            return t("book_full", lang, b, date=K.fmt_date(d, lang), time=bad, alt=tail)
     return None
 
 
@@ -148,9 +196,11 @@ def booking_step(ctx: Context, n: str, lang: str, state: dict[str, Any], start: 
             action = Action("create_reservation", {
                 "name": name, "phone": slots.get("phone", ""), "party_size": int(slots["party"]),
                 "rdate": slots["date"], "rtime": slots["time"],
+                "status": "confirmed" if b.auto_confirm else "pending",
             })
             state.pop("flow", None)
-            return (t("book_done", lang, b, date=d_txt, time=tm, party=slots["party"], name=name),
+            key = "book_done_auto" if b.auto_confirm else "book_done_pending"
+            return (t(key, lang, b, date=d_txt, time=tm, party=slots["party"], name=name),
                     state, [action], "booking_done")
 
     found = extract_slots(ctx, n, flow.get("expect"), slots)

@@ -50,5 +50,12 @@ après une pause peut dépasser le délai de LINE, et le disque n'est pas persis
    (ou collez-les dans l'admin → *Connect LINE*). Notez la **clé admin** affichée.
 4. Dans LINE Developers → Messaging API : **Webhook URL** = `https://votre-domaine/webhook/mon-resto`, activez **Use webhook**, cliquez **Verify** (doit afficher *Success*).
 5. Dans LINE Official Account Manager → *Response settings* : désactivez « Auto-response messages » et « Greeting message » (le robot s'en charge) ; gardez « Webhooks » activé.
-6. Ajoutez le compte comme ami avec votre LINE, envoyez `/owner <clé admin>` : vous recevrez les alertes et le rapport quotidien.
+6. Dans l'admin → *Connecter LINE* → « ขอรหัสเชื่อมต่อ » : un code à 6 chiffres s'affiche. Ajoutez le compte comme ami avec votre LINE personnel et envoyez `/owner 123456` : vous recevrez les alertes et le rapport du soir (le code vaut 15 min, usage unique).
 7. Testez en écrivant au compte : « ร้านเปิดกี่โมง ».
+
+## Exploitation
+- **Une seule instance** du serveur (SQLite) ; le worker interne traite la file d'attente. Sondes : `GET /health` → `{status, worker, queue}`.
+- **Journaux** : `logs/app.log` (JSON, rotation 5 × 2 Mo). Aucun texte de client n'y est écrit.
+- **Derrière Caddy/nginx** : lancez `uvicorn app.main:app --proxy-headers --forwarded-allow-ips='*'` (ou gardez `python run.py` et mettez le proxy en local uniquement) pour que le blocage anti brute-force voie la vraie adresse.
+- **Redémarrage** : rien n'est perdu (base SQLite + file d'attente durable ; les événements interrompus repartent).
+- **Sauvegarde** quotidienne de `data/line_agent.db` ; **mise à jour** : `git pull && pip install -r requirements.txt && systemctl restart line-agent` (la base se migre seule).

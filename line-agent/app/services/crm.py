@@ -23,8 +23,9 @@ def upsert_customer(client_id: int, line_user_id: str, now: datetime, display_na
     return db.row("SELECT * FROM customers WHERE id=?", (cid,)), True
 
 
-def bump_messages(customer_id: int) -> None:
-    db.execute("UPDATE customers SET message_count = message_count + 1 WHERE id=?", (customer_id,))
+def bump_messages(customer_id: int, lang: str = "") -> None:
+    db.execute("UPDATE customers SET message_count = message_count + 1, lang=CASE WHEN ?<>'' THEN ? ELSE lang END WHERE id=?",
+               (lang, lang, customer_id))
 
 
 def set_consent(customer_id: int, value: int) -> None:

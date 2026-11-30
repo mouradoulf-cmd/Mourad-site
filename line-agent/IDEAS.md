@@ -28,3 +28,9 @@ Prix = abonnement mensuel faible + installation une fois ; les prix sont des hyp
    - Problème : pas le temps ni l'idée de poster ; photos prises mais jamais publiées.
    - Solution : le commerçant envoie 5 photos sur LINE, reçoit 5 légendes + hashtags + meilleure heure. **490 ฿/mois** (12 posts).
    - Pourquoi : ils achètent déjà des « admins de page » à 3 000–8 000 ฿ ; vous êtes 10× moins cher et en LINE.
+
+## Session 2 (après audit) — idées complémentaires
+1. **Pack « Ouverture LINE » pour commerçants sans compte LINE OA** — problème : beaucoup n'ont qu'un profil perso. Solution : création + réglage complet du compte officiel, QR code imprimé, bot actif en 1 jour. **1 500–2 500 ฿ une fois** (+ abonnement bot). Pourquoi : barrière d'entrée enlevée, vous êtes le seul à le faire en anglais/thaï à Jomtien.
+2. **Rapport hebdomadaire « ce que vos clients demandent »** — problème : le patron ne sait pas ce que les clients veulent. Solution : synthèse du bot (questions non répondues, plats demandés, heures de pointe) + 3 conseils concrets. **inclus dans Pro 590 ฿**, ou 199 ฿/mois seul. Pourquoi : donnée unique, justifie l'abonnement chaque mois.
+3. **Bot de réservation pour location de scooters / tours / bateaux** — problème : questions de disponibilité et prix par durée en 5 langues. Solution : même moteur, catalogue au lieu de menu, acompte PromptPay. **590–990 ฿/mois**. Pourquoi : clients touristes qui écrivent à toute heure, panier élevé.
+4. **Programme « 5 avis Google en 5 jours »** — problème : peu d'avis récents. Solution : le bot, après une réservation honorée, envoie un message poli avec le lien d'avis (consentement requis). **299 ฿/mois** en option. Pourquoi : l'avis = plus de clients, effet visible en 1 mois.

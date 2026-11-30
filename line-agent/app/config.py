@@ -43,6 +43,14 @@ class Settings:
     daily_report_hour: int  # heure locale du rapport quotidien, -1 = désactivé
     rate_limit_per_min: int
     default_timezone: str
+    llm2_provider: str = "none"    # 2e modèle de repli (même format que le 1er)
+    llm2_model: str = ""
+    llm2_base_url: str = ""
+    llm2_api_key: str = ""
+    reminder_hour: int = 10        # heure locale du rappel « demain vous avez réservé », -1 = désactivé
+    retention_days: int = 365      # purge des messages plus vieux (0 = jamais)
+    log_dir: str = "logs"          # fichier logs/app.log (rotation)
+    worker: bool = True            # file d'attente en arrière-plan (False dans les tests)
 
 
 def load_settings() -> Settings:
@@ -61,6 +69,14 @@ def load_settings() -> Settings:
         daily_report_hour=_int("DAILY_REPORT_HOUR", 21),
         rate_limit_per_min=_int("RATE_LIMIT_PER_MIN", 20),
         default_timezone=os.environ.get("TIMEZONE", "Asia/Bangkok"),
+        llm2_provider=os.environ.get("LLM2_PROVIDER", "none").strip().lower(),
+        llm2_model=os.environ.get("LLM2_MODEL", ""),
+        llm2_base_url=os.environ.get("LLM2_BASE_URL", ""),
+        llm2_api_key=os.environ.get("LLM2_API_KEY", ""),
+        reminder_hour=_int("REMINDER_HOUR", 10),
+        retention_days=_int("RETENTION_DAYS", 365),
+        log_dir=os.environ.get("LOG_DIR", str(root / "logs")),
+        worker=os.environ.get("WORKER", "1") not in ("0", "false", "no"),
     )
 
 
