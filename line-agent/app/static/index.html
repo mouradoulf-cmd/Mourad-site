@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>LINE Agent — Admin</title>
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<div id="login" hidden>
+  <div class="card">
+    <h2 data-i="login">Sign in</h2>
+    <label for="slug">Shop ID (slug)</label><input id="slug" autocapitalize="none" autocomplete="username">
+    <label for="key">Admin key</label><input id="key" type="password" autocomplete="current-password" placeholder="lk_...">
+    <p id="loginerr" class="err"></p>
+    <button class="primary" id="loginbtn" style="width:100%">Sign in</button>
+    <p class="muted">The admin key was shown once when the shop was created.</p>
+  </div>
+</div>
+
+<div id="app" hidden>
+<header><h1 id="shopname">…</h1>
+  <div class="row" style="flex:none"><select id="ui" aria-label="Language" style="width:auto"><option value="en">EN</option><option value="th">ไทย</option></select>
+  <button id="logout">Logout</button></div></header>
+<nav id="tabs"></nav>
+<main>
+  <section id="t-dash"></section>
+  <section id="t-shop" hidden></section>
+  <section id="t-menu" hidden></section>
+  <section id="t-faq" hidden></section>
+  <section id="t-book" hidden></section>
+  <section id="t-cust" hidden></section>
+  <section id="t-test" hidden></section>
+  <section id="t-line" hidden></section>
+</main>
+</div>
+<div id="toast" role="status"></div>
+<script src="admin.js"></script>
+</body>
+</html>

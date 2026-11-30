@@ -1,0 +1,22 @@
+# Render Blueprint. ⚠ Le plan gratuit de Render s'endort après inactivité et n'a PAS de disque persistant :
+# la base SQLite serait effacée à chaque redéploiement. Pour de vrais clients : plan payant + disque (ci-dessous)
+# ou un VPS à 5 $ (voir DEPLOY.md).
+services:
+  - type: web
+    name: line-agent
+    runtime: python
+    plan: starter            # « free » possible pour une démo seulement
+    buildCommand: pip install -r requirements.txt
+    startCommand: python run.py
+    healthCheckPath: /health
+    envVars:
+      - key: SUPER_ADMIN_KEY
+        generateValue: true
+      - key: DB_PATH
+        value: /data/line_agent.db
+      - key: PUBLIC_BASE_URL
+        sync: false
+    disk:
+      name: data
+      mountPath: /data
+      sizeGB: 1
