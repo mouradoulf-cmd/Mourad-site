@@ -138,3 +138,10 @@ arabe connue par sa version en darija (aussi « cuite » dans le HTML). Pour cor
 ET dans le HTML de `nm/ma/`. Accueil, services, prix et démarrage en darija ; mentions légales en arabe classique. Bouton « الدارجة » ajouté
 au sélecteur de langue de toutes les pages (drapeau marocain avec l'étiquette « دارجة »). Les offres affichées sont celles de la version arabe
 (en euros, avec la fiche Google) : à mettre à jour si Mourad vise des clients au Maroc. À faire : relecture par un Marocain natif.
+
+## Sabai Room — massage dans la chambre (Bew, amie de Mourad) (14 décembre 2026)
+Site : https://mouradoulf-cmd.github.io/Mourad-site/sabai-room/ (branche `claude/thai-app-mnw166`, dossier `sabai-room/`).
+Concept « Do not disturb » (panneau de porte 3D), 6 langues (EN, RU, ZH, KO, HI, TH), réservation WhatsApp pré-remplie anglais + thaï,
+WhatsApp de Bew +66 64 014 6867. Pas de vraie photo d'elle (sa demande) : photos Unsplash d'illustration. Positionnement « massage
+thérapeutique uniquement » partout. Prix proposés par Claude (Thaï 500/700/900, huile 600/850/1100, pieds 450/600, dos-cou 500/700)
+dans `sabai-room/assets/js/config.js`. À confirmer avec Mourad : prix, nom, massages qu'elle fait vraiment, serviettes/huiles apportées, LINE.
