@@ -284,3 +284,10 @@ html:lang(th) .pr__q, html:lang(zh-CN) .pr__q, html:lang(ko) .pr__q, html:lang(h
 html.rv .reveal { opacity: 0; transform: translateY(30px); transition: opacity 1s var(--ease), transform 1s var(--ease); }
 html.rv .reveal.in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { html.rv .reveal { opacity: 1; transform: none; transition: none; } }
+
+/* flags in the language menu */
+.flag { width: 24px; height: 18px; flex: none; border-radius: 3px; object-fit: cover; box-shadow: 0 0 0 1px rgba(255, 255, 255, .18); }
+.lang__btn { gap: 8px; padding: 0 12px 0 10px; }
+.lang__list button { display: flex; align-items: center; gap: 12px; }
+.brand__name { white-space: nowrap; }
+@media (max-width: 400px) { .lang__code { display: none; } .lang__btn { padding: 0 10px; } .brand__name { font-size: 22px; } }

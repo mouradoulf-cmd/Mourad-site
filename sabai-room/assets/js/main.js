@@ -49,6 +49,8 @@
     document.title = m ? m[0] : enTitle;
     if (descEl) descEl.content = m ? m[1] : enDesc;
     document.querySelectorAll(".lang__code").forEach(function (el) { el.textContent = l.toUpperCase(); });
+    var FLAG = { en: "gb", th: "th", ru: "ru", zh: "cn", ko: "kr", hi: "in" };
+    document.querySelectorAll(".lang__flag").forEach(function (el) { el.src = "assets/flags/" + FLAG[l] + ".svg"; });
     document.querySelectorAll("[data-lang]").forEach(function (b) { b.setAttribute("aria-current", b.getAttribute("data-lang") === l ? "true" : "false"); });
     try { localStorage.setItem("sabaiLang", l); } catch (e) {}
     renderDur(); total();
