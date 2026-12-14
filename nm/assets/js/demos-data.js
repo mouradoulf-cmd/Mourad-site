@@ -8,7 +8,7 @@
  *   "site" (Site web) · "video" (Vidéo IA) · "formation" (Formation). `path` is relative to /Mourad-site/,
  *   or a full https:// URL for something hosted elsewhere.
  */
-window.NM_UPDATED = "2026-11-27";
+window.NM_UPDATED = "2026-12-14";
 
 window.NM_DEMOS = [
   { slug: "steak-dek-naew", name: "Steak Dek Naew (สเต็กเด็กแนว)", type: "Steakhouse", city: "Pattaya (à confirmer)", date: "2026-11-19", status: "prete", phone: "", note: "Premier client. Site 3 langues (thaï, anglais, français) fait avec ses vraies photos + son menu QR (menus/steak-dek-naew/). À compléter : adresse, horaires, LINE/WhatsApp du patron." },
@@ -38,6 +38,7 @@ window.NM_LINKS = [
     { name: "Démo prospect · AZUR Restaurant & Lounge (Na Jomtien, prototype non officiel)", icon: "🌊", path: "menus/azur-restaurant-demo/", note: "Faite de nuit depuis leur carte publique (194 lignes dont carte russe, 20 langues, thème Ivoire). Photos libres de droits = illustrations. WhatsApp 094 658 0105 / LINE @809igzdv. Mourad loge dans la même résidence : possible en personne. Message FR/EN/TH dans clients/azur-restaurant/message.md (rien envoyé)" },
     { name: "Menu QR · Tahiti Beach Club (à montrer au restaurant)", icon: "🏖️", path: "menus/tahiti-beach-club/", note: "Leur menu à eux : 156 plats et boissons, 20 langues, leur plage en héros, photos d'illustration (mention en bas). Panier + écran serveur" },
     { name: "Site web · Steak Dek Naew", icon: "🥩", path: "demos/steak-dek-naew/", note: "Le site du restaurant : héros photo + assiettes, section menu QR avec téléphone. TH/EN/FR" },
+    { name: "Site web · Sabai Room (massage à l'hôtel, Bew)", icon: "💆", path: "sabai-room/", note: "Massage dans la chambre, Pattaya. Concept « Do not disturb », 6 langues (EN RU ZH KO HI TH), réservation WhatsApp prête en anglais + thaï. WhatsApp de Bew 064 014 6867. À confirmer : prix, nom, massages faits, LINE" },
     { name: "Menu QR · Fisherman's Garden (démo prospect)", icon: "🍹", path: "menus/fishermans-garden/", note: "Carte complète (200 articles : plats + boissons, 9 langues) lue sur 22 photos du menu papier. À montrer en direct au patron" },
     { name: "Menu QR · Thai Foods (brouillon)", icon: "🍤", path: "menus/thai-seafood/", note: "78 plats, 9 langues, photos tirées des panneaux du patron. Nom lu sur l'enseigne, à confirmer" },
     { name: "Menu QR · Steak Dek Naew", icon: "🥩", path: "menus/steak-dek-naew/", note: "Premier client réel : 52 plats, 9 langues, prix lus sur son menu papier" }
