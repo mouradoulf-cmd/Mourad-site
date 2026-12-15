@@ -13,6 +13,10 @@
 
   /* ---------- i18n ---------- */
   var LANGS = ["en", "ru", "zh", "ko", "hi", "th"];
+  /* each language has its own baked page (/, /ru/, /zh/, …) so search engines index all six */
+  var PAGE = root.getAttribute("data-page-lang") || "en";
+  var BASE = location.pathname.replace(/(ru|zh|ko|hi|th)\/(index\.html)?$/, "").replace(/index\.html$/, "");
+  function go(l) { try { localStorage.setItem("sabaiLang", l); } catch (e) {} location.href = BASE + (l === "en" ? "" : l + "/") + location.hash; }
   var HTML_LANG = { en: "en", ru: "ru", zh: "zh-CN", ko: "ko", hi: "hi", th: "th" };
   var FONTS = {
     th: "Noto+Sans+Thai:wght@300;400;500;600",
@@ -50,9 +54,8 @@
     if (descEl) descEl.content = m ? m[1] : enDesc;
     document.querySelectorAll(".lang__code").forEach(function (el) { el.textContent = l.toUpperCase(); });
     var FLAG = { en: "gb", th: "th", ru: "ru", zh: "cn", ko: "kr", hi: "in" };
-    document.querySelectorAll(".lang__flag").forEach(function (el) { el.src = "assets/flags/" + FLAG[l] + ".svg"; });
+    document.querySelectorAll(".lang__flag").forEach(function (el) { el.src = (PAGE === "en" ? "" : "../") + "assets/flags/" + FLAG[l] + ".svg"; });
     document.querySelectorAll("[data-lang]").forEach(function (b) { b.setAttribute("aria-current", b.getAttribute("data-lang") === l ? "true" : "false"); });
-    try { localStorage.setItem("sabaiLang", l); } catch (e) {}
     renderDur(); total();
   }
   function detect() {
@@ -71,7 +74,9 @@
   });
   ll.addEventListener("click", function (e) {
     var b = e.target.closest("[data-lang]"); if (!b) return;
-    apply(b.getAttribute("data-lang")); closeLang(); lb.focus();
+    var l = b.getAttribute("data-lang"); closeLang();
+    if (l === PAGE) { lb.focus(); return; }
+    go(l);
   });
   document.addEventListener("click", function (e) { if (!ll.hidden && !e.target.closest(".lang")) closeLang(); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !ll.hidden) { closeLang(); lb.focus(); } });
@@ -173,6 +178,14 @@
     setTimeout(function () { document.querySelectorAll(".reveal:not(.in)").forEach(function (el) { if (el.getBoundingClientRect().top < window.innerHeight) el.classList.add("in"); }); }, 1500);
   }
 
-  apply(detect());
+  /* old ?lang= links and first visits in a supported language land on the matching page */
+  var q = null; try { q = new URLSearchParams(location.search).get("lang"); } catch (e) {}
+  var stored = null; try { stored = localStorage.getItem("sabaiLang"); } catch (e) {}
+  if (q && LANGS.indexOf(q) > -1 && q !== PAGE) { go(q); return; }
+  if (!q && PAGE === "en" && !stored) {
+    var nav = (navigator.language || "en").toLowerCase().slice(0, 2);
+    if (nav !== "en" && LANGS.indexOf(nav) > -1) { go(nav); return; }
+  }
+  apply(PAGE);
   onScroll();
 })();

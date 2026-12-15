@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sabai Room · Card</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600&display=swap" rel="stylesheet">
+<style>
+@font-face { font-family: "Cormorant"; font-style: normal; font-weight: 300 700; src: url("assets/fonts/cormorant-garamond-latin.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant"; font-style: italic; font-weight: 300 700; src: url("assets/fonts/cormorant-garamond-italic-latin.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant"; font-style: normal; font-weight: 300 700; src: url("assets/fonts/cormorant-garamond-cyrillic.woff2") format("woff2"); unicode-range: U+0400-045F; }
+@font-face { font-family: "Inter Tight"; font-weight: 300 700; src: url("assets/fonts/inter-tight-latin.woff2") format("woff2"); }
+@font-face { font-family: "Inter Tight"; font-weight: 300 700; src: url("assets/fonts/inter-tight-cyrillic.woff2") format("woff2"); unicode-range: U+0400-045F; }
+@page { size: 105mm 148mm; margin: 0; }
+* { box-sizing: border-box; margin: 0; }
+html, body { background: #0b1210; }
+body { display: grid; place-items: center; min-height: 100vh; font-family: "Inter Tight", "Noto Sans Thai", sans-serif; color: #ece4d4; }
+.card { width: 105mm; height: 148mm; position: relative; overflow: hidden; padding: 9mm 8mm 7mm; display: flex; flex-direction: column; align-items: center; text-align: center;
+  background: radial-gradient(90% 50% at 50% 0%, rgba(217,183,122,.18), transparent 70%), linear-gradient(180deg, #12201b, #0b1210); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.card::before { content: ""; position: absolute; inset: 3.5mm; border: .3mm solid rgba(217,183,122,.55); border-radius: 4mm; pointer-events: none; }
+.mark { width: 11mm; height: 11mm; fill: #d9b77a; stroke: #d9b77a; }
+.name { font: 500 11mm/1 "Cormorant", serif; color: #f3ead9; margin-top: 2mm; }
+.name em { color: #f0d9a8; }
+.tag { margin-top: 2.5mm; font: 600 2.6mm/1.3 "Inter Tight", sans-serif; letter-spacing: .28em; text-transform: uppercase; color: #d9b77a; }
+.big { margin-top: 5mm; font: 400 8mm/1.05 "Cormorant", serif; color: #f3ead9; }
+.big em { font-style: italic; color: #f0d9a8; }
+.langs { margin-top: 2.5mm; font-size: 3.1mm; line-height: 1.5; color: #cfc4af; }
+.qr { margin-top: 5mm; background: #f3ead9; padding: 2.6mm; border-radius: 3mm; width: 36mm; height: 36mm; }
+.qr svg { width: 100%; height: 100%; display: block; }
+.scan { margin-top: 2.5mm; font: 600 3.1mm/1.3 "Inter Tight", sans-serif; color: #f0d9a8; }
+.scan small { display: block; font-weight: 400; color: #b5ab98; font-size: 2.8mm; }
+.prices { margin-top: 4mm; display: flex; gap: 3mm; justify-content: center; font-size: 2.8mm; color: #ece4d4; }
+.prices b { display: block; font: 600 4.4mm/1.1 "Cormorant", serif; color: #f0d9a8; font-feature-settings: "lnum" 1; }
+.foot { margin-top: auto; font-size: 2.6mm; color: #b5ab98; line-height: 1.45; }
+.foot strong { color: #ece4d4; font-weight: 600; font-size: 3.4mm; letter-spacing: .03em; }
+</style>
+</head>
+<body>
+<div class="card">
+  <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4c3.6 5 5.6 8.8 5.6 12.4a5.6 5.6 0 0 1-11.2 0C10.4 12.8 12.4 9 16 4z"/><path d="M5 24c4.5-2.4 7.9-2.4 11 0s6.5 2.4 11 0" fill="none" stroke-width="1.6"/></svg>
+  <p class="name">Sabai <em>Room</em></p>
+  <p class="tag">In-room massage · Pattaya</p>
+  <p class="big">The spa comes <em>to your room.</em></p>
+  <p class="langs">นวดถึงห้องพัก · Массаж в номере<br>客房按摩 · 객실 마사지</p>
+  <div class="qr" id="qr"></div>
+  <p class="scan">Scan to book on WhatsApp<small>สแกนเพื่อจองทาง WhatsApp</small></p>
+  <div class="prices"><span><b>฿500</b>Thai</span><span><b>฿600</b>Oil</span><span><b>฿450</b>Foot</span><span><b>฿500</b>Back &amp; neck</span></div>
+  <p class="foot"><strong>WhatsApp +66 64 014 6867</strong><br>Travel included · Pattaya · Jomtien · Pratumnak<br>Professional therapeutic massage only · 60 min prices</p>
+</div>
+<script src="assets/js/qrcode.js"></script>
+<script>
+  var url = "https://wa.me/66640146867?text=" + encodeURIComponent("Hello Sabai Room! I'd like a massage in my room.");
+  var q = qrcode(0, "M"); q.addData(url); q.make();
+  document.getElementById("qr").innerHTML = q.createSvgTag({ cellSize: 4, margin: 0, scalable: true });
+</script>
+</body>
+</html>

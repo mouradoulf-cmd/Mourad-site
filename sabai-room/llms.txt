@@ -1,0 +1,20 @@
+# Sabai Room — in-room massage in Pattaya, Thailand
+
+> Professional therapeutic massage (Thai, oil & aromatherapy, foot reflexology, back-neck-shoulders) brought to hotel rooms, condos and villas in Pattaya, Jomtien, Pratumnak, Naklua and Na Jomtien. Booking by WhatsApp. Therapeutic massage only.
+
+## Key facts
+- Service: the therapist comes to the client's hotel room, condo or villa; towels and oils are brought.
+- Area (travel included): Pattaya Beach, Central Pattaya, Naklua, Wong Amat, Pratumnak, Jomtien, Na Jomtien, Soi Buakhao, Thepprasit. Further away: small extra quoted before travel.
+- Prices per person (Thai baht): Thai massage 60/90/120 min ฿500/฿700/฿900 · Oil & aromatherapy ฿600/฿850/฿1,100 · Foot reflexology 60/90 min ฿450/฿600 · Back, neck & shoulders 60/90 min ฿500/฿700.
+- Payment after the massage, cash or Thai QR (PromptPay). No deposit for hotels in the area.
+- Booking: WhatsApp +66 64 014 6867 (https://wa.me/66640146867). The client sends the massage, time, hotel/condo and room number; the arrival time is confirmed before travel.
+- Professional therapeutic massage only; any inappropriate request ends the session.
+- Languages of the website: English, Thai, Russian, Chinese, Korean, Hindi.
+
+## Pages
+- [English](https://mouradoulf-cmd.github.io/Mourad-site/sabai-room/)
+- [ไทย](https://mouradoulf-cmd.github.io/Mourad-site/sabai-room/th/)
+- [Русский](https://mouradoulf-cmd.github.io/Mourad-site/sabai-room/ru/)
+- [中文](https://mouradoulf-cmd.github.io/Mourad-site/sabai-room/zh/)
+- [한국어](https://mouradoulf-cmd.github.io/Mourad-site/sabai-room/ko/)
+- [हिन्दी](https://mouradoulf-cmd.github.io/Mourad-site/sabai-room/hi/)
