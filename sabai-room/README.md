@@ -16,3 +16,9 @@ oil 1544161515-4ab6ce6db874 · foot 1675159364615-38e1f6b62282 · neck 151982355
 hanger 1792422618510-03885afd746f · kit 1706795033849-7ca391f007c5 · room 1618773928121-c32242e63f39 ·
 bay 1702546330003-5d4dec1563c3 · night 1770668891698-faed64274d4e · g-oil 1515377905703-c4788e51af15 ·
 g-candles 1601479604588-68d9e6d386b5 · g-towels 1790148574034-1d1756d1fcbf · g-hands 1745327883508-b6cd32e5dde5
+
+## v2 colours (2026-12-15, Mourad's request): rose & plum
+Deep plum + blush + rose gold (tokens in `assets/css/style.css`), rose mark everywhere (icon: EmojiOne monotone "rose",
+CC BY 4.0, emojione.com), rose photo in the final section and on the Google cover (Unsplash 1580124917341-d318cbacc34f).
+Google Business logo/cover: `assets/img/google-logo.png`, `assets/img/google-cover.png` (rendered from `brand.html`).
+"Professional therapeutic massage only" stays on every page, the card and the Google listing.
