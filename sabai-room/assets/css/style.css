@@ -300,3 +300,12 @@ html.rv .reveal.in { opacity: 1; transform: none; }
 @media (max-width: 760px) { .final { background:
   radial-gradient(90% 70% at 50% 45%, rgba(21, 10, 17, .5), rgba(21, 10, 17, .92) 80%),
   url("../img/rose-p-800.webp") 50% 30% / cover no-repeat, var(--ink); } }
+
+/* WhatsApp buttons in WhatsApp green (v6) */
+.btn--gold.js-wa, #bk button[type="submit"], .dock__btn--wa, .pill--wa {
+  background: linear-gradient(180deg, #2fd66f, #159c48); color: #fff; border-color: transparent;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, .18);
+  box-shadow: 0 10px 28px rgba(37, 211, 102, .28), inset 0 1px 0 rgba(255, 255, 255, .35);
+}
+.btn--gold.js-wa:hover, #bk button[type="submit"]:hover { box-shadow: 0 16px 38px rgba(37, 211, 102, .38), inset 0 1px 0 rgba(255, 255, 255, .35); }
+.btn--gold.js-wa svg, #bk button[type="submit"] svg, .dock__btn--wa svg, .pill--wa svg { fill: #fff; color: #fff; }
