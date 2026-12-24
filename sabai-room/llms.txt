@@ -18,3 +18,4 @@
 - [中文](https://mouradoulf-cmd.github.io/Mourad-site/sabai-room/zh/)
 - [한국어](https://mouradoulf-cmd.github.io/Mourad-site/sabai-room/ko/)
 - [हिन्दी](https://mouradoulf-cmd.github.io/Mourad-site/sabai-room/hi/)
+- [Guide: in-room massage in Pattaya (prices, areas, hotel rules, payment)](https://mouradoulf-cmd.github.io/Mourad-site/sabai-room/in-room-massage-pattaya/)
