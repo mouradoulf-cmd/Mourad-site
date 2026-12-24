@@ -47,11 +47,11 @@ body { display: grid; place-items: center; min-height: 100vh; font-family: "Inte
   <div class="qr" id="qr"></div>
   <p class="scan">Scan to book on WhatsApp<small>สแกนเพื่อจองทาง WhatsApp</small></p>
   <div class="prices"><span><b>฿500</b>Thai</span><span><b>฿600</b>Oil</span><span><b>฿450</b>Foot</span><span><b>฿500</b>Back &amp; neck</span></div>
-  <p class="foot"><strong>WhatsApp +66 64 014 6867</strong><br>Travel included · Pattaya · Jomtien · Pratumnak<br>Professional therapeutic massage only · 60 min prices</p>
+  <p class="foot"><strong>WhatsApp &amp; LINE +66 98 551 1956</strong><br>Travel included · Pattaya · Jomtien · Pratumnak<br>Professional therapeutic massage only · 60 min prices</p>
 </div>
 <script src="assets/js/qrcode.js"></script>
 <script>
-  var url = "https://wa.me/66640146867?text=" + encodeURIComponent("Hello Sabai Room! I'd like a massage in my room.");
+  var url = "https://wa.me/66985511956?text=" + encodeURIComponent("Hello Sabai Room! I'd like a massage in my room.");
   var q = qrcode(0, "M"); q.addData(url); q.make();
   document.getElementById("qr").innerHTML = q.createSvgTag({ cellSize: 4, margin: 0, scalable: true });
 </script>
