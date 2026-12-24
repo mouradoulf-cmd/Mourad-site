@@ -1,5 +1,7 @@
 # Sabai Room — in-room massage, Pattaya (client: Bew, via Mourad)
 
+**Moved (2026-12-24):** the live site is now https://sabairoom.github.io/ (repo sabairoom/sabairoom.github.io, GitHub organization "sabairoom", so the address shows no personal name). This folder keeps the source history and only redirects; edit the new repo from now on.
+
 Plain HTML/CSS/JS, no build. Concept: "Do not disturb" — a 3D hotel door hanger in the hero (swings, flips on scroll)
 and a room-service style massage menu. Night jade + candle gold, Cormorant Garamond + Inter Tight (self-hosted, from Malee).
 
