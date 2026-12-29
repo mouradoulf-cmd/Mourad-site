@@ -6,25 +6,8 @@
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   /* ---------- contact links from config ---------- */
-  var waBase = "https://wa.me/" + (C.whatsapp || "66985511956");
+  var waBase = "https://wa.me/" + (C.whatsapp || "33759007838");
   document.querySelectorAll(".js-wa").forEach(function (a) { a.href = waBase; });
-  /* No calls: WhatsApp and LINE only. The LINE buttons copy the number (LINE has no link to add a phone number). */
-  function toast(msg) {
-    var el = document.querySelector(".toast");
-    if (!el) { el = document.createElement("div"); el.className = "toast"; el.setAttribute("role", "status"); document.body.appendChild(el); }
-    el.textContent = msg; el.classList.add("is-on");
-    clearTimeout(toast.t); toast.t = setTimeout(function () { el.classList.remove("is-on"); }, 3200);
-  }
-  document.querySelectorAll(".js-copy").forEach(function (a) {
-    a.addEventListener("click", function (e) {
-      e.preventDefault();
-      var n = C.line_number || a.getAttribute("data-num");
-      var ok = function () { toast(t("cta.copied") || "Number copied: add it in LINE"); };
-      var ask = function () { window.prompt("LINE", n); };
-      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(n).then(ok, ask); else ask();
-    });
-  });
-  document.querySelectorAll(".js-line").forEach(function (a) { if (C.line) { a.href = C.line; a.hidden = false; } });
 
   /* ---------- i18n ---------- */
   var LANGS = ["en", "ru", "zh", "ko", "hi", "th"];

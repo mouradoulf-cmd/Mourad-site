@@ -5,8 +5,8 @@
 Plain HTML/CSS/JS, no build. Concept: "Do not disturb" — a 3D hotel door hanger in the hero (swings, flips on scroll)
 and a room-service style massage menu. Night jade + candle gold, Cormorant Garamond + Inter Tight (self-hosted, from Malee).
 
-- Settings: `assets/js/config.js` (WhatsApp, LINE number, prices per service and length).
-- Contact (2026-12-24): +66 98 551 1956, WhatsApp and LINE only, no calls (Bew's number removed). The LINE buttons copy the number (LINE has no link to add a phone number); a note under the buttons says "WhatsApp & LINE only · no calls" in all 6 languages.
+- Settings: `assets/js/config.js` (WhatsApp, prices per service and length).
+- Contact (2026-12-29): owner's WhatsApp +33 7 59 00 78 38 only, no LINE, no calls. Older numbers removed.
 - Languages: EN baked in the HTML, RU / ZH / KO / HI / TH in `assets/js/i18n.js` (machine-written: native proofreading needed).
 - Booking builder → WhatsApp message in English + Thai (for the therapist), with total.
 - Positioning: professional therapeutic massage only, stated in the hero, promises, FAQ and footer (protects the therapist,

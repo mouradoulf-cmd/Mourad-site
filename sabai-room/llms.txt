@@ -8,7 +8,7 @@
 - Prices per person (Thai baht): Thai massage 60/90/120 min ฿500/฿700/฿900 · Oil & aromatherapy ฿600/฿850/฿1,100 · Foot reflexology 60/90 min ฿450/฿600 · Back, neck & shoulders 60/90 min ฿500/฿700.
 - Payment after the massage, cash or Thai QR (PromptPay). No deposit for hotels in the area.
 - Moved to https://sabairoom.github.io/ (this folder only redirects now).
-- Booking: WhatsApp or LINE +66 98 551 1956 (https://wa.me/66985511956). Messages only, no phone calls. The client sends the massage, time, hotel/condo and room number; the arrival time is confirmed before travel.
+- Booking: WhatsApp +33 7 59 00 78 38 (https://wa.me/33759007838). Messages only, no phone calls. The client sends the massage, time, hotel/condo and room number; the arrival time is confirmed before travel.
 - Professional therapeutic massage only; any inappropriate request ends the session.
 - Languages of the website: English, Thai, Russian, Chinese, Korean, Hindi.
 
