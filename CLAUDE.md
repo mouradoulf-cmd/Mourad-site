@@ -432,3 +432,4 @@ Pour chaque site proposé à un client : le lien envoyé porte le **nom du resta
 est signé **NM Studio** (jamais « Mourad », ni son nom, ni où il habite). Ton du message : « NM Studio, des sites pas chers mais de grande qualité ».
 Ne jamais envoyer depuis une adresse email qui affiche son nom. Vérifier aussi les balises de partage (`og:image`, `canonical`) et le pied de page.
 La page reste marquée « maquette non officielle » et `noindex` tant que le client n'a pas dit oui.
+Adresse (créée le 2026-12-31) : organisation GitHub `Nmstudio-website`, dépôt `nmstudio-website.github.io` (branche `main`, publié tout seul) = un dossier par client → `https://nmstudio-website.github.io/<nom-du-restaurant>/`. Toutes les nouvelles maquettes vont là, jamais dans ce dépôt ; dépôt public : aucun nom de Mourad, aucune note de prospection. Vérifier avec `grep -rniE "mourad|oulf"` avant de publier.
