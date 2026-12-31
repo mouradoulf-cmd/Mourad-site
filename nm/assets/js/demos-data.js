@@ -58,6 +58,8 @@ window.NM_LINKS = [
     { name: "SOCAP Paysage", path: "socap-paysage/", note: "Paysagiste (Ain) · démo premium" },
     { name: "Georgian House (maquette)", path: "https://nmstudio-website.github.io/georgian-house/", note: "Restaurant géorgien (Schiltigheim) · le four s’ouvre sur le vrai pain, carte complète" },
     { name: "La Table des Champs (maquette)", path: "https://nmstudio-website.github.io/la-table-des-champs/", note: "Restaurant sous une yourte (Loire) · on sort par le toit et on découvre les champs" },
+    { name: "El Andalous (maquette)", path: "https://nmstudio-website.github.io/el-andalous/", note: "Restaurant marocain, Lyon 3e. Maquette non officielle, photos d'illustration." },
+    { name: "Sofram Grill (maquette)", path: "https://nmstudio-website.github.io/sofram-grill/", note: "Restaurant turc, Vénissieux. Maquette non officielle, photos d'illustration." },
     { name: "Giulivo", path: "giulivo/", note: "Restaurant (Vicopisano) · carte à feuilleter, lumières qui s’allument" }
   ] },
   { space: "site", pane: "tools", group: "Mes outils", items: [
