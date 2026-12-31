@@ -23,6 +23,8 @@ Mourad met à jour la colonne « Statut » (ou le dit à Claude), et Claude la r
 | Sofram Grill | Vénissieux (FR) | https://nmstudio-website.github.io/sofram-grill/ | numéro invalide, aucun autre trouvé | aucun |
 | Le Timgad chez Hafsi | Lyon 3e (FR) | https://nmstudio-website.github.io/le-timgad/ | maquette prête le 2026-12-31, à envoyer par Mourad | mobile sur 4 fiches, non appelé |
 | Kebab Karamanli 2005 | Lyon 2e (FR) | https://nmstudio-website.github.io/kebab-karamanli/ | maquette prête le 2026-12-31, à envoyer par Mourad | mobile sur 3 fiches, non appelé |
+| Le Souffle du Maroc | Saint-Étienne (FR) | https://nmstudio-website.github.io/le-souffle-du-maroc/ | maquette prête le 2026-12-31, à envoyer par Mourad | mobile sur 3 fiches, non appelé |
+| Asya Kebab & Grillade | Vaulx-en-Velin (FR) | https://nmstudio-website.github.io/asya-kebab/ | maquette prête le 2026-12-31, à envoyer par Mourad | mobile sur 3 fiches, non appelé |
 
 Aucune réponse reçue à ce jour (dit par Mourad 2026-11-30).
 
