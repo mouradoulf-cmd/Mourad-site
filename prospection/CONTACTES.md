@@ -29,6 +29,10 @@ Mourad met à jour la colonne « Statut » (ou le dit à Claude), et Claude la r
 | Le Royaume de Saba | Angers (FR) | https://nmstudio-website.github.io/le-royaume-de-saba/ | maquette prête le 2026-12-31, à envoyer par Mourad | WhatsApp indiqué sur OpenStreetMap, non appelé |
 | Le Bistrot Créole | Égreville (FR) | https://nmstudio-website.github.io/le-bistrot-creole/ | maquette prête le 2026-12-31, à envoyer par Mourad | mobile publié, WhatsApp non vérifié, non appelé |
 | La Pause Locale | Métabief (FR) | https://nmstudio-website.github.io/la-pause-locale/ | maquette prête le 2026-12-31, à envoyer par Mourad | WhatsApp indiqué sur OpenStreetMap, non appelé |
+| Nasip | Cagliari (IT) | https://nmstudio-website.github.io/nasip/ | maquette prête le 2026-12-31, à envoyer par Mourad | WhatsApp indiqué sur OpenStreetMap, non appelé |
+| Mabrouk | Alghero (IT) | https://nmstudio-website.github.io/mabrouk-alghero/ | maquette prête le 2026-12-31, à envoyer par Mourad | WhatsApp indiqué sur OpenStreetMap, non appelé |
+| La Pignatta | Monza (IT) | https://nmstudio-website.github.io/la-pignatta-monza/ | maquette prête le 2026-12-31, à envoyer par Mourad | WhatsApp indiqué sur OpenStreetMap, non appelé |
+| Dodo Lab Taqueria | Pagani (IT) | https://nmstudio-website.github.io/dodo-lab-taqueria/ | maquette prête le 2026-12-31, à envoyer par Mourad | WhatsApp indiqué sur OpenStreetMap, non appelé |
 
 Aucune réponse reçue à ce jour (dit par Mourad 2026-11-30).
 
