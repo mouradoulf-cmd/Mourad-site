@@ -27,6 +27,8 @@ Mourad met à jour la colonne « Statut » (ou le dit à Claude), et Claude la r
 | Asya Kebab & Grillade | Vaulx-en-Velin (FR) | https://nmstudio-website.github.io/asya-kebab/ | maquette prête le 2026-12-31, à envoyer par Mourad | mobile sur 3 fiches, non appelé |
 | La Médina | Pontarlier (FR) | https://nmstudio-website.github.io/la-medina/ | maquette prête le 2026-12-31, à envoyer par Mourad | WhatsApp indiqué sur OpenStreetMap, non appelé |
 | Le Royaume de Saba | Angers (FR) | https://nmstudio-website.github.io/le-royaume-de-saba/ | maquette prête le 2026-12-31, à envoyer par Mourad | WhatsApp indiqué sur OpenStreetMap, non appelé |
+| Le Bistrot Créole | Égreville (FR) | https://nmstudio-website.github.io/le-bistrot-creole/ | maquette prête le 2026-12-31, à envoyer par Mourad | mobile publié, WhatsApp non vérifié, non appelé |
+| La Pause Locale | Métabief (FR) | https://nmstudio-website.github.io/la-pause-locale/ | maquette prête le 2026-12-31, à envoyer par Mourad | WhatsApp indiqué sur OpenStreetMap, non appelé |
 
 Aucune réponse reçue à ce jour (dit par Mourad 2026-11-30).
 
