@@ -434,3 +434,9 @@ que le canal existe vraiment (bouton/lien WhatsApp ou LINE publié par le restau
 Claude n'envoie rien et ne voit pas les réponses : demander à Mourad ce qu'il a déjà contacté en cas de doute, puis mettre à jour le registre.
 Pour la Thaïlande, la vente en personne (Jomtien/Pattaya, il habite à côté) marche mieux qu'un message à froid : toujours la proposer en premier.
 Nouveaux menus : la langue du pays du restaurant en PREMIER (réglage `forceDefaultLang:true`, `defaultLang` = langue locale, langue locale en tête de `langs`) ; déjà dans le moteur `menus/assets/menu.js`.
+
+## Démarchage : signer NM Studio, jamais le prénom (demandé par Mourad, 2026-12-31)
+Pour chaque site proposé à un client : le lien envoyé porte le **nom du restaurant** (jamais l'adresse `mouradoulf-cmd.github.io`), et le message
+est signé **NM Studio** (jamais « Mourad », ni son nom, ni où il habite). Ton du message : « NM Studio, des sites pas chers mais de grande qualité ».
+Ne jamais envoyer depuis une adresse email qui affiche son nom. Vérifier aussi les balises de partage (`og:image`, `canonical`) et le pied de page.
+La page reste marquée « maquette non officielle » et `noindex` tant que le client n'a pas dit oui.
