@@ -60,6 +60,8 @@ window.NM_LINKS = [
     { name: "La Table des Champs (maquette)", path: "https://nmstudio-website.github.io/la-table-des-champs/", note: "Restaurant sous une yourte (Loire) · on sort par le toit et on découvre les champs" },
     { name: "El Andalous (maquette)", path: "https://nmstudio-website.github.io/el-andalous/", note: "Restaurant marocain, Lyon 3e. Maquette non officielle, photos d'illustration." },
     { name: "Sofram Grill (maquette)", path: "https://nmstudio-website.github.io/sofram-grill/", note: "Restaurant turc, Vénissieux. Maquette non officielle, photos d'illustration." },
+    { name: "Le Timgad (maquette)", path: "https://nmstudio-website.github.io/le-timgad/", note: "Restaurant algérien, Lyon 3e. Maquette non officielle, photos d'illustration." },
+    { name: "Kebab Karamanli (maquette)", path: "https://nmstudio-website.github.io/kebab-karamanli/", note: "Kebab, Lyon 2e. Maquette non officielle, photos d'illustration." },
     { name: "Only Tawouk (maquette)", path: "https://nmstudio-website.github.io/only-tawouk/", note: "Food truck libanais, Lyon Grange-Blanche. Maquette non officielle, photos d'illustration." },
     { name: "Giulivo", path: "giulivo/", note: "Restaurant (Vicopisano) · carte à feuilleter, lumières qui s’allument" }
   ] },

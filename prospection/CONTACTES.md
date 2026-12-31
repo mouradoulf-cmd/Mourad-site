@@ -16,6 +16,13 @@ Mourad met à jour la colonne « Statut » (ou le dit à Claude), et Claude la r
 | ครัววัชรี Watcharee Thai Seafood | Jomtien | menus/watcharee-thai-seafood | relancé / à confirmer | — |
 | Pelmeni Club | Pattaya | menus/pelmeni-club-demo | à confirmer | — |
 | Comptoir Filia | Gleizé (FR) | maquette retirée | STOP le 2026-12-31 : ne plus jamais contacter | SMS |
+| Georgian House | Lyon (FR) | https://nmstudio-website.github.io/georgian-house/ | message envoyé (Mourad, 2026-12-31) | SMS |
+| La Table des Champs | FR | https://nmstudio-website.github.io/la-table-des-champs/ | message envoyé (Mourad, 2026-12-31) | SMS |
+| El Andalous | Lyon 3e (FR) | https://nmstudio-website.github.io/el-andalous/ | message envoyé (Mourad, 2026-12-31) | SMS |
+| Only Tawouk | Lyon 3e (FR) | https://nmstudio-website.github.io/only-tawouk/ | message envoyé (Mourad, 2026-12-31) | SMS |
+| Sofram Grill | Vénissieux (FR) | https://nmstudio-website.github.io/sofram-grill/ | numéro invalide, aucun autre trouvé | aucun |
+| Le Timgad chez Hafsi | Lyon 3e (FR) | https://nmstudio-website.github.io/le-timgad/ | maquette prête le 2026-12-31, à envoyer par Mourad | mobile sur 4 fiches, non appelé |
+| Kebab Karamanli 2005 | Lyon 2e (FR) | https://nmstudio-website.github.io/kebab-karamanli/ | maquette prête le 2026-12-31, à envoyer par Mourad | mobile sur 3 fiches, non appelé |
 
 Aucune réponse reçue à ce jour (dit par Mourad 2026-11-30).
 
