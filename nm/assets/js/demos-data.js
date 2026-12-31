@@ -58,6 +58,7 @@ window.NM_LINKS = [
     { name: "SOCAP Paysage", path: "socap-paysage/", note: "Paysagiste (Ain) · démo premium" },
     { name: "Comptoir Filia (maquette)", path: "https://nmstudio-website.github.io/comptoir-filia/", note: "Restaurant (Gleizé) · assiette-soleil, crêpe mille trous sous le doigt · à proposer au client" },
     { name: "Georgian House (maquette)", path: "https://nmstudio-website.github.io/georgian-house/", note: "Restaurant géorgien (Schiltigheim) · le four s’ouvre sur le vrai pain, carte complète" },
+    { name: "La Table des Champs (maquette)", path: "https://nmstudio-website.github.io/la-table-des-champs/", note: "Restaurant sous une yourte (Loire) · on sort par le toit et on découvre les champs" },
     { name: "Giulivo", path: "giulivo/", note: "Restaurant (Vicopisano) · carte à feuilleter, lumières qui s’allument" }
   ] },
   { space: "site", pane: "tools", group: "Mes outils", items: [
