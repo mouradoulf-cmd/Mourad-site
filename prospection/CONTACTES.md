@@ -15,6 +15,7 @@ Mourad met à jour la colonne « Statut » (ou le dit à Claude), et Claude la r
 | Milk & Madu | Bali | menus/milk-madu-demo | à confirmer | lien wa.me publié sur leur site |
 | ครัววัชรี Watcharee Thai Seafood | Jomtien | menus/watcharee-thai-seafood | relancé / à confirmer | — |
 | Pelmeni Club | Pattaya | menus/pelmeni-club-demo | à confirmer | — |
+| Comptoir Filia | Gleizé (FR) | maquette retirée | STOP le 2026-12-31 : ne plus jamais contacter | SMS |
 
 Aucune réponse reçue à ce jour (dit par Mourad 2026-11-30).
 
