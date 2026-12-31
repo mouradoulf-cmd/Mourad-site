@@ -64,6 +64,8 @@ window.NM_LINKS = [
     { name: "Kebab Karamanli (maquette)", path: "https://nmstudio-website.github.io/kebab-karamanli/", note: "Kebab, Lyon 2e. Maquette non officielle, photos d'illustration." },
     { name: "Le Souffle du Maroc (maquette)", path: "https://nmstudio-website.github.io/le-souffle-du-maroc/", note: "Restaurant marocain, Saint-Étienne. Maquette non officielle, photos d'illustration." },
     { name: "Asya Kebab & Grillade (maquette)", path: "https://nmstudio-website.github.io/asya-kebab/", note: "Restaurant turc, Vaulx-en-Velin. Maquette non officielle, photos d'illustration." },
+    { name: "La Médina (maquette)", path: "https://nmstudio-website.github.io/la-medina/", note: "Restaurant marocain, Pontarlier. Maquette non officielle, photos d'illustration." },
+    { name: "Le Royaume de Saba (maquette)", path: "https://nmstudio-website.github.io/le-royaume-de-saba/", note: "Restaurant éthiopien, Angers. Maquette non officielle, photos d'illustration." },
     { name: "Only Tawouk (maquette)", path: "https://nmstudio-website.github.io/only-tawouk/", note: "Food truck libanais, Lyon Grange-Blanche. Maquette non officielle, photos d'illustration." },
     { name: "Giulivo", path: "giulivo/", note: "Restaurant (Vicopisano) · carte à feuilleter, lumières qui s’allument" }
   ] },
