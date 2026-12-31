@@ -56,6 +56,7 @@ window.NM_LINKS = [
   ] },
   { space: "site", pane: "demos", group: "Démos premium déjà prêtes", items: [
     { name: "SOCAP Paysage", path: "socap-paysage/", note: "Paysagiste (Ain) · démo premium" },
+    { name: "Comptoir Filia (maquette)", path: "comptoir-filia/", note: "Restaurant (Gleizé) · assiette-soleil, crêpe mille trous sous le doigt · à proposer au client" },
     { name: "Giulivo", path: "giulivo/", note: "Restaurant (Vicopisano) · carte à feuilleter, lumières qui s’allument" }
   ] },
   { space: "site", pane: "tools", group: "Mes outils", items: [
