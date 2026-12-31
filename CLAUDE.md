@@ -426,3 +426,9 @@ ne correspond, chercher davantage (autres noms, autres requêtes) plutôt que de
 
 ## Radar Menus QR — prospection mondiale (2026-11-27, priorité n°1 de Mourad)
 `prospection/` : moteur Python sans dépendance (OpenStreetMap/Overpass via miroir maps.mail.ru + pages publiques des restaurants), score /100 explicable, messages en 14 langues, tableau de bord = artifact privé (base `db` : collections `prospects`, `runs`, `index/known`). Objectif : ≥ 1 prospect **qualifié** par jour, jamais fabriqué ; rien n'est envoyé sans Mourad ; email à froid interdit en Allemagne/Autriche ; « stop » = jamais recontacter. Les prospects ne vont **pas** dans le dépôt (public). Tâche quotidienne cloud (18h47 Thaïlande), texte dans `prospection/DAILY.md`. Détails : `prospection/README.md`.
+
+## Démarchage : signer NM Studio, jamais le prénom (demandé par Mourad, 2026-12-31)
+Pour chaque site proposé à un client : le lien envoyé porte le **nom du restaurant** (jamais l'adresse `mouradoulf-cmd.github.io`), et le message
+est signé **NM Studio** (jamais « Mourad », ni son nom, ni où il habite). Ton du message : « NM Studio, des sites pas chers mais de grande qualité ».
+Ne jamais envoyer depuis une adresse email qui affiche son nom. Vérifier aussi les balises de partage (`og:image`, `canonical`) et le pied de page.
+La page reste marquée « maquette non officielle » et `noindex` tant que le client n'a pas dit oui.
