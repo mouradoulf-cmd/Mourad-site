@@ -75,6 +75,7 @@ window.NM_LINKS = [
     { name: "Kumpir The Happy Potato (maquette)", path: "https://nmstudio-website.github.io/kumpir-the-happy-potato/", note: "Pommes de terre garnies, Luxembourg. Maquette non officielle, photos d'illustration." },
     { name: "M&J (maquette)", path: "https://nmstudio-website.github.io/mj-specialites/", note: "Syrien et libanais, Montreux. Maquette non officielle, photos d'illustration." },
     { name: "Le Thé (maquette)", path: "https://nmstudio-website.github.io/le-the-geneve/", note: "Dim sum et thés, Genève. Maquette non officielle, photos d'illustration." },
+    { name: "Jassans Kebab Pide House (maquette)", path: "https://nmstudio-website.github.io/jassans-kebab-pide-house/", note: "Tacos, kebab et pides, Jassans-Riottier. Maquette non officielle, photos d'illustration." },
     { name: "La Médina (maquette)", path: "https://nmstudio-website.github.io/la-medina/", note: "Restaurant marocain, Pontarlier. Maquette non officielle, photos d'illustration." },
     { name: "Le Royaume de Saba (maquette)", path: "https://nmstudio-website.github.io/le-royaume-de-saba/", note: "Restaurant éthiopien, Angers. Maquette non officielle, photos d'illustration." },
     { name: "Only Tawouk (maquette)", path: "https://nmstudio-website.github.io/only-tawouk/", note: "Food truck libanais, Lyon Grange-Blanche. Maquette non officielle, photos d'illustration." },
