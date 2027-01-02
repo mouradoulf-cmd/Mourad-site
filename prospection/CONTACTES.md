@@ -38,7 +38,7 @@ Mourad met à jour la colonne « Statut » (ou le dit à Claude), et Claude la r
 | Kumpir The Happy Potato | Luxembourg (LU) | https://nmstudio-website.github.io/kumpir-the-happy-potato/ | maquette prête le 2026-12-31, à envoyer par Mourad | mobile publié ; kumpir.lu = page vide, WhatsApp non vérifié, non appelé |
 | M&J Spécialités syriennes et libanaises | Territet-Montreux (CH) | https://nmstudio-website.github.io/mj-specialites/ | maquette prête le 2026-12-31, à envoyer par Mourad | mobile publié, WhatsApp non vérifié, non appelé |
 | Le Thé | Genève (CH) | https://nmstudio-website.github.io/le-the-geneve/ | maquette prête le 2026-12-31, à envoyer par Mourad | mobile publié, WhatsApp non vérifié, non appelé |
-| Jassans Kebab Pide House | Jassans-Riottier (01), France | 06 52 08 70 87 (flyer du restaurant, WhatsApp non vérifié) | maquette en ligne 02/01/2027, message à envoyer ou à montrer sur place |  |
+| Jassans Kebab Pide House | Jassans-Riottier (01) | https://nmstudio-website.github.io/jassans-kebab-pide-house/ | maquette prête le 2027-01-02, à envoyer ou à montrer sur place | 06 52 08 70 87 lu sur leur flyer, WhatsApp non vérifié, non appelé |
 
 Aucune réponse reçue à ce jour (dit par Mourad 2026-11-30).
 
